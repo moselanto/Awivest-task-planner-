@@ -53,6 +53,13 @@ def load_social():
     p=os.path.join(DATA,'social-media-posts.csv')
     return sorted(_csv('social-media-posts.csv'),key=lambda r:r['date']) if os.path.exists(p) else []
 
+AWI_OWNERS=('agnes','treasurer','director','board','member')
+def split_actions(T):
+    open_=[t for t in T if t['status']!='Done & Delivered']
+    them=[t for t in open_ if any(k in t['owner'].lower() for k in AWI_OWNERS) or t['status'] in ('Awaiting Feedback','Blocked')]
+    me=[t for t in open_ if t not in them]
+    return sorted(them,key=lambda t:t['due']), sorted(me,key=lambda t:t['due'])
+
 def load_register():
     R=[]
     for r in _csv('document-register.csv'):
@@ -192,6 +199,23 @@ def build_xlsx():
     SV.set_column('A:A',5); SV.set_column('B:B',34); SV.set_column('C:C',72); SV.set_column('D:D',14)
     ch=wb.add_chart({'type':'pie'}); ch.add_series({'categories':"='Services Map'!$B$5:$B$12",'values':"='Services Map'!$D$5:$D$12",'data_labels':{'percentage':True},'points':[{'fill':{'color':c}} for c in [PUR,MAG,LIM,DARK,'#B4A7D6','#F4B6D6','#D5E8A8','#7F7F7F']]})
     ch.set_title({'name':'Deliverables by service line','name_font':{'color':PUR,'size':11}}); ch.set_size({'width':560,'height':360}); SV.insert_chart('B18',ch)
+    # Follow-up sheet (easy view)
+    FU=wb.add_worksheet('Follow-Up'); header(FU,'FOLLOW-UP LIST - WHAT IS NEEDED AND FROM WHOM','Plain-language action list, sorted by due date. Red = overdue, amber = due within 7 days. Update the status in data/tasks.csv; this sheet rebuilds automatically.')
+    them,me=split_actions(T)
+    def fu_block(r,title,items,colour):
+        FU.merge_range(r,0,r,6,title,F(bold=True,font_color='white',bg_color=colour,font_size=12))
+        for c,h in enumerate(['#','What is needed','Who','Due','Days left','Status','Notes']): FU.write(r+1,c,h,hdr)
+        for i,t in enumerate(items):
+            rr=r+2+i; FU.write(rr,0,i+1,cellc); FU.write(rr,1,t['title'],cellb); FU.write(rr,2,t['owner'],cellc)
+            FU.write_datetime(rr,3,d(t['due']),datef); FU.write_formula(rr,4,f'=D{rr+1}-TODAY()',cellc); FU.write(rr,5,t['status'],cellc); FU.write(rr,6,t['notes'],cell)
+        if items:
+            FU.conditional_format(r+2,4,r+1+len(items),4,{'type':'cell','criteria':'<','value':0,'format':wb.add_format({'bg_color':'#C00000','font_color':'white','bold':True})})
+            FU.conditional_format(r+2,4,r+1+len(items),4,{'type':'cell','criteria':'between','minimum':0,'maximum':7,'format':wb.add_format({'bg_color':'#FFC000','bold':True})})
+        return r+3+len(items)
+    r=fu_block(3,f'A. WAITING FOR THE CHAIRLADY / DIRECTORS / TREASURER  ({len(them)} items)',them,MAG)
+    fu_block(r+1,f'B. MOSES - IN PROGRESS AND NEXT  ({len(me)} items)',me,PUR)
+    for c,w_ in zip(range(7),[5,52,16,12,10,18,44]): FU.set_column(c,c,w_)
+    FU.set_tab_color(MAG); FU.fit_to_pages(1,0)
     # Social media register
     SMP=load_social()
     SM=wb.add_worksheet('Social Media'); header(SM,'SOCIAL MEDIA POSTS REGISTER - 2026','Every post published on the AWIVEST pages (Facebook, Instagram, LinkedIn, X). Source: data/social-media-posts.csv - add a row for each new post.')
@@ -251,7 +275,7 @@ def build_xlsx():
     G.write('B10','Register of work done (January - December 2026), forward plan and live programme status',F(font_size=12,font_color=MAG,bold=True))
     info=[("Client","Awivest Enterprises Limited (African Women Investors)"),("Prepared for","Dr. Agnes Odinga, Founder & Chairlady"),("Prepared by","Moses Njeru Munyi - Digital, Technical & Administrative Services"),("Version / date","Auto-built from the repository  |  "+TODAY_LONG),("Repository","https://github.com/moselanto/Awivest-task-planner-"),("Classification","Confidential - AWIVEST internal use")]
     for i,(a,b) in enumerate(info): G.write(11+i,1,a,bold); G.write(11+i,2,b,body)
-    rows=[("SHEETS",None),("Dashboard","KPIs and four live charts."),("Task Planner","Forward plan with owner, priority, dates, status, health flag and 18-week timeline."),("Work Log","Register of every deliverable in 2026 with repository path and the Chairlady's review columns."),("Members Portal","Module status and milestones for github.com/awiportal/membersportal."),("Registrations","Safaricom lines (completed), M-PESA Paybill (pending) and KOFISI office."),("Services Map","The eight service lines on invoice INV-1427 with live counts."),("Document Register","Every file sent to the Chairlady and where it is stored in the repository."),("Lists","Dropdown options. Edit here to update every dropdown."),
+    rows=[("SHEETS",None),("Follow-Up","START HERE: one simple list of what is needed, from whom and by when."),("Dashboard","KPIs and four live charts."),("Task Planner","Forward plan with owner, priority, dates, status, health flag and 18-week timeline."),("Work Log","Register of every deliverable in 2026 with repository path and the Chairlady's review columns."),("Members Portal","Module status and milestones for github.com/awiportal/membersportal."),("Registrations","Safaricom lines (completed), M-PESA Paybill (pending) and KOFISI office."),("Services Map","The eight service lines on invoice INV-1427 with live counts."),("Document Register","Every file sent to the Chairlady and where it is stored in the repository."),("Lists","Dropdown options. Edit here to update every dropdown."),
     ("WEEKLY ROUTINE",None),("1","Log each new submission in the Work Log and save the file in the repository."),("2","Update task Status and Due dates; add new tasks in the blank rows."),("3","Review the Dashboard: clear anything Overdue or Due soon first."),("4","Commit the updated workbook to GitHub with a short message."),
     ("STATUS KEY",None),("Not Started 0%","Planned but not begun."),("In Progress 50%","Being worked on."),("Blocked 25%","Waiting on documents or decisions outside Moses's control."),("Draft Shared 65%","Draft sent for review."),("Awaiting Feedback 80%","Delivered; awaiting the Chairlady's review or approval."),("Done & Delivered 100%","Complete and handed over.")]
     r=18
@@ -260,7 +284,7 @@ def build_xlsx():
         else: G.write(r,1,a,bold); G.write(r,2,b,body)
         r+=1
     G.set_column('A:A',2); G.set_column('B:B',24); G.set_column('C:C',95)
-    order=['Cover & Guide','Dashboard','Task Planner','Work Log','Members Portal','Social Media','Registrations','Services Map','Document Register','Lists']
+    order=['Cover & Guide','Follow-Up','Dashboard','Task Planner','Work Log','Members Portal','Social Media','Registrations','Services Map','Document Register','Lists']
     wb.worksheets_objs.sort(key=lambda s:order.index(s.name)); G.activate(); G.set_first_sheet(); L.hide()
     wb.close(); print('xlsx ok', len(DOCS))
 
@@ -330,6 +354,25 @@ def build_docx():
     cw=collections.Counter(x['workstream'] for x in D); cs=collections.Counter(x['status'] for x in D)
     done=sum(v for k,v in cs.items() if k.startswith('Delivered') or k=='Completed'); aw=sum(v for k,v in cs.items() if 'awaiting' in k or 'pending' in k.lower())
     pub=sum(1 for r in REG if not r.get('restricted')); restr=sum(1 for r in REG if r.get('restricted'))
+    them,me=split_actions(T)
+    cs0=collections.Counter(x['status'] for x in D)
+    n_done=sum(v for k,v in cs0.items() if k.startswith('Delivered') or k in ('Completed',))
+    n_wait=sum(v for k,v in cs0.items() if 'awaiting' in k.lower() or 'pending' in k.lower())
+    n_on=sum(v for k,v in cs0.items() if k in ('Ongoing',) or 'progress' in k.lower())
+    doc.add_heading('At a glance',1)
+    para('This page summarises the whole report: what has been done, what is in progress, and what is needed from the Chairlady to move forward. Details follow in the sections below.',italic=True,size=10)
+    t=doc.add_table(rows=2,cols=3); t.alignment=WD_TABLE_ALIGNMENT.CENTER
+    for i,(lab,val,col) in enumerate([("Done and delivered",n_done,'A6CE39'),("Ongoing / in progress",n_on,'782B70'),("Waiting for review or approval",n_wait,'EB068C')]):
+        c=t.rows[0].cells[i]; c.text=''; r_=c.paragraphs[0].add_run(str(val)); r_.bold=True; r_.font.size=Pt(26); r_.font.color.rgb=RGBColor(255,255,255); c.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.CENTER; shade(c,col)
+        c=t.rows[1].cells[i]; c.text=''; r_=c.paragraphs[0].add_run(lab); r_.bold=True; r_.font.size=Pt(10); c.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.CENTER; shade(c,'F5EAF3')
+        for row in t.rows: row.cells[i].width=Cm(5.5)
+    doc.add_paragraph()
+    doc.add_heading('What is needed from the Chairlady, directors and Treasurer',2)
+    table(['#','What is needed','Who','By'],[[i+1,x['title'],x['owner'],fmt(x['due'])] for i,x in enumerate(them)],[0.8,10.6,3,2.2],size=9)
+    doc.add_heading('What Moses is doing next',2)
+    table(['#','Task','By','Status'],[[i+1,x['title'],fmt(x['due']),x['status']] for i,x in enumerate(me)],[0.8,10.6,2.2,3],size=9)
+    para('How to follow up: the same lists are on the Follow-Up sheet of the Task Planner, sorted by due date, with overdue items in red and items due within 7 days in amber.',italic=True,size=9)
+    doc.add_page_break()
     doc.add_heading('1. Executive summary',1)
     para(f'Following the AWI Wealth & Investment Summit in December 2025, and at the Chairlady\'s request at our most recent meeting, this report sets out the work carried out for AWIVEST between January and December 2026. It is compiled from the emails, documents, WhatsApp updates and code repositories produced over the year.')
     para(f'In total, {len(D)} deliverables were produced across six workstreams. {done} have been delivered or completed, and {aw} are awaiting the Chairlady\'s review, approval or action by the directors. {len(REG)} supporting files are catalogued in the document register.')
@@ -456,6 +499,15 @@ def build_readme():
     a('2. The **Build report and planner** action runs automatically (Actions tab, about 1 minute).')
     a('3. It rebuilds the Word report, the Excel planner, `data/planner.json` and this README, commits them, and publishes them to the **latest** release, so the download links above update.\n')
     a('Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting Feedback`, `Blocked`, `Done & Delivered`.\n')
+    them,me=split_actions(J['tasks'])
+    a('## What needs action now\n')
+    a(f'### A. Waiting for the Chairlady / directors / Treasurer ({len(them)})\n')
+    a('| # | What is needed | Who | By |\n|---|---|---|---|')
+    for i,t in enumerate(them): a(f"| {i+1} | {t['title']} | {t['owner']} | {t['due']} |")
+    a(f'\n### B. Moses - in progress and next ({len(me)})\n')
+    a('| # | Task | By | Status |\n|---|---|---|---|')
+    for i,t in enumerate(me): a(f"| {i+1} | {t['title']} | {t['due']} | {t['status']} |")
+    a('')
     a('## At a glance\n')
     a('| Measure | Value |\n|---|---|')
     a(f'| Deliverables, 2026 | **{len(D)}** |')

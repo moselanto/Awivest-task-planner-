@@ -27,6 +27,52 @@ These files are rebuilt automatically every time the data in this repository cha
 
 Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting Feedback`, `Blocked`, `Done & Delivered`.
 
+## What needs action now
+
+### A. Waiting for the Chairlady / directors / Treasurer (15)
+
+| # | What is needed | Who | By |
+|---|---|---|---|
+| 1 | Agnes: confirm exiting members' payouts | Agnes | 2026-12-11 |
+| 2 | Website prototype: Chairlady go-ahead (awivest.com/preview-d973dd74) | Agnes | 2026-12-11 |
+| 3 | Meeting with Mercy's photography team on social media | Agnes/Moses | 2026-12-11 |
+| 4 | KOFISI renewal: sign addendum (to 18 Feb 2027) and settle INV-30260 | Agnes | 2026-12-11 |
+| 5 | Treasurer: provide year-end data (Treasurer Data Request 2026) | Agnes/Treasurer | 2026-12-18 |
+| 6 | Investor portal: Agnes real-account test | Agnes | 2026-12-18 |
+| 7 | Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details | Agnes | 2026-12-18 |
+| 8 | Decision on KES 109,741.80 paid personally by the Chairlady (reimburse or credit) | Agnes/Treasurer | 2026-12-18 |
+| 9 | M-PESA Paybill: directors complete outstanding documents | Agnes/Directors | 2026-12-31 |
+| 10 | Special Funds Workbook: feedback and shortlist | Agnes | 2026-12-31 |
+| 11 | Fund Scenario Planner: calibrate with fund value, split, fees | Agnes/Moses | 2026-12-31 |
+| 12 | Engagement terms: KES 35,000/month retainer approval | Agnes/Members | 2026-12-31 |
+| 13 | 2027 templates (Corporate Calendar, Budget FY2027): board approval | Agnes/Board | 2026-12-31 |
+| 14 | Investment strategy paper: board decision on four options | Agnes/Board | 2027-01-15 |
+| 15 | CMA investor verification: implement record updates | Moses | 2027-01-31 |
+
+### B. Moses - in progress and next (19)
+
+| # | Task | By | Status |
+|---|---|---|---|
+| 1 | KOFISI end-of-year party RSVP (11 Dec) | 2026-12-08 | In Progress |
+| 2 | Report of Work Done (January - December 2026): review with the Chairlady | 2026-12-09 | In Progress |
+| 3 | Social media banners - December/holiday series | 2026-12-18 | In Progress |
+| 4 | KOFISI: submit approved members' list and logo files for screens | 2026-12-18 | Not Started |
+| 5 | Collect corporate phone from William & keep line active | 2026-12-18 | In Progress |
+| 6 | Move staging.awivest.com to live awivest.com | 2026-12-23 | Not Started |
+| 7 | Finalise Annual, Financial & Welfare Reports 2026 after review | 2026-12-31 | In Progress |
+| 8 | Other tasks assigned by the Chairlady | 2026-12-31 | In Progress |
+| 9 | Expense Register 2026: record remaining 2026 expenses and issue year-end Expenditure Report | 2027-01-10 | In Progress |
+| 10 | Draft AWI Membership Agreement | 2027-01-15 | Not Started |
+| 11 | Draft AWI Terms & Conditions | 2027-01-15 | Not Started |
+| 12 | Draft AWI Confidentiality Agreement (NDA) | 2027-01-15 | Not Started |
+| 13 | Post-launch SEO/AEO/GEO checks: Search Console, schema validation | 2027-01-15 | Not Started |
+| 14 | Investor portal go-live / cutover | 2027-01-31 | Not Started |
+| 15 | Reconcile member contributions 2018-2026 | 2027-01-31 | Not Started |
+| 16 | Start the 2027 Expense Register and budget tracking from the 2027 templates | 2027-01-31 | Not Started |
+| 17 | KOFISI office: regular checks and coordination | 2027-02-18 | In Progress |
+| 18 | Finalise policies and governance stack to approved versions | 2027-02-28 | In Progress |
+| 19 | Investor portal: post-launch modules (M-PESA payments, notifications) | 2027-03-31 | Not Started |
+
 ## At a glance
 
 | Measure | Value |
@@ -35,7 +81,7 @@ Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting
 | Files in this repository (`deliverables/`) | **66** |
 | Files withheld (sensitive, held privately) | 19 |
 | Social media posts recorded (`data/social-media-posts.csv`) | 11 |
-| Open tasks | 0 |
+| Open tasks | 34 |
 | Members Portal build | 91% |
 
 | Workstream | Deliverables |
@@ -51,6 +97,40 @@ Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting
 
 | Due | Task | Owner | Status |
 |---|---|---|---|
+| 2026-12-08 | KOFISI end-of-year party RSVP (11 Dec) | Moses | In Progress |
+| 2026-12-09 | Report of Work Done (January - December 2026): review with the Chairlady | Moses | In Progress |
+| 2026-12-11 | Agnes: confirm exiting members' payouts | Agnes | Awaiting Feedback |
+| 2026-12-11 | Website prototype: Chairlady go-ahead (awivest.com/preview-d973dd74) | Agnes | Awaiting Feedback |
+| 2026-12-11 | Meeting with Mercy's photography team on social media | Agnes/Moses | Not Started |
+| 2026-12-11 | KOFISI renewal: sign addendum (to 18 Feb 2027) and settle INV-30260 | Agnes | Awaiting Feedback |
+| 2026-12-18 | Treasurer: provide year-end data (Treasurer Data Request 2026) | Agnes/Treasurer | Awaiting Feedback |
+| 2026-12-18 | Social media banners - December/holiday series | Moses | In Progress |
+| 2026-12-18 | KOFISI: submit approved members' list and logo files for screens | Moses | Not Started |
+| 2026-12-18 | Investor portal: Agnes real-account test | Agnes | Awaiting Feedback |
+| 2026-12-18 | Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details | Agnes | Awaiting Feedback |
+| 2026-12-18 | Collect corporate phone from William & keep line active | Moses | In Progress |
+| 2026-12-18 | Decision on KES 109,741.80 paid personally by the Chairlady (reimburse or credit) | Agnes/Treasurer | Awaiting Feedback |
+| 2026-12-23 | Move staging.awivest.com to live awivest.com | Moses | Not Started |
+| 2026-12-31 | Finalise Annual, Financial & Welfare Reports 2026 after review | Moses | In Progress |
+| 2026-12-31 | M-PESA Paybill: directors complete outstanding documents | Agnes/Directors | Blocked |
+| 2026-12-31 | Special Funds Workbook: feedback and shortlist | Agnes | Awaiting Feedback |
+| 2026-12-31 | Fund Scenario Planner: calibrate with fund value, split, fees | Agnes/Moses | Awaiting Feedback |
+| 2026-12-31 | Engagement terms: KES 35,000/month retainer approval | Agnes/Members | Awaiting Feedback |
+| 2026-12-31 | 2027 templates (Corporate Calendar, Budget FY2027): board approval | Agnes/Board | Awaiting Feedback |
+| 2026-12-31 | Other tasks assigned by the Chairlady | Moses | In Progress |
+| 2027-01-10 | Expense Register 2026: record remaining 2026 expenses and issue year-end Expenditure Report | Moses | In Progress |
+| 2027-01-15 | Draft AWI Membership Agreement | Moses | Not Started |
+| 2027-01-15 | Draft AWI Terms & Conditions | Moses | Not Started |
+| 2027-01-15 | Draft AWI Confidentiality Agreement (NDA) | Moses | Not Started |
+| 2027-01-15 | Investment strategy paper: board decision on four options | Agnes/Board | Awaiting Feedback |
+| 2027-01-15 | Post-launch SEO/AEO/GEO checks: Search Console, schema validation | Moses | Not Started |
+| 2027-01-31 | Investor portal go-live / cutover | Moses | Not Started |
+| 2027-01-31 | Reconcile member contributions 2018-2026 | Moses | Not Started |
+| 2027-01-31 | CMA investor verification: implement record updates | Moses | Awaiting Feedback |
+| 2027-01-31 | Start the 2027 Expense Register and budget tracking from the 2027 templates | Moses | Not Started |
+| 2027-02-18 | KOFISI office: regular checks and coordination | Moses | In Progress |
+| 2027-02-28 | Finalise policies and governance stack to approved versions | Moses | In Progress |
+| 2027-03-31 | Investor portal: post-launch modules (M-PESA payments, notifications) | Moses | Not Started |
 
 ## Work done
 
