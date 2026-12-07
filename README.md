@@ -30,10 +30,10 @@ Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting
 
 | Measure | Value |
 |---|---|
-| Deliverables, 2026 | **77** |
+| Deliverables, 2026 | **83** |
 | Files in this repository (`deliverables/`) | **66** |
 | Files withheld (sensitive, held privately) | 19 |
-| Open tasks | 28 |
+| Open tasks | 0 |
 | Members Portal build | 91% |
 
 | Workstream | Deliverables |
@@ -42,41 +42,13 @@ Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting
 | Strategy & Investment Advisory | 6 |
 | Governance, Policy & Legal | 10 |
 | Finance, Reporting & Records | 14 |
-| Operations & Administration | 19 |
-| Website, Branding & Communications | 10 |
+| Operations & Administration | 21 |
+| Website, Branding & Communications | 14 |
 
 ## Open tasks
 
 | Due | Task | Owner | Status |
 |---|---|---|---|
-| 2026-12-08 | KOFISI end-of-year party RSVP (11 Dec) | Moses | In Progress |
-| 2026-12-09 | Report of Work Done (June-December 2026) | Moses | Draft Shared |
-| 2026-12-11 | Agnes: confirm exiting members' payouts | Agnes | Awaiting Feedback |
-| 2026-12-11 | Website prototype: Agnes review on phone and desktop | Agnes | Awaiting Feedback |
-| 2026-12-11 | Meeting with Mercy's photography team on social media | Agnes/Moses | Not Started |
-| 2026-12-11 | KOFISI renewal: sign addendum (to 18 Feb 2027) and settle INV-30260 | Agnes | Awaiting Feedback |
-| 2026-12-18 | Treasurer: provide year-end data (Treasurer Data Request 2026) | Agnes/Treasurer | Awaiting Feedback |
-| 2026-12-18 | Social media banners - December/holiday series | Moses | In Progress |
-| 2026-12-18 | KOFISI: submit approved members' list and logo files for screens | Moses | Not Started |
-| 2026-12-18 | Investor portal: Agnes real-account test | Agnes | Awaiting Feedback |
-| 2026-12-18 | Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details | Agnes | Awaiting Feedback |
-| 2026-12-18 | Collect corporate phone from William & keep line active | Moses | In Progress |
-| 2026-12-23 | Website go-live (publish improved site) | Moses | Not Started |
-| 2026-12-31 | Finalise Annual, Financial & Welfare Reports 2026 after review | Moses | In Progress |
-| 2026-12-31 | M-PESA Paybill: directors complete outstanding documents | Agnes/Directors | Blocked |
-| 2026-12-31 | Special Funds Workbook: feedback and shortlist | Agnes | Awaiting Feedback |
-| 2026-12-31 | Fund Scenario Planner: calibrate with fund value, split, fees | Agnes/Moses | Awaiting Feedback |
-| 2026-12-31 | Engagement terms: KES 35,000/month retainer approval | Agnes/Members | Awaiting Feedback |
-| 2026-12-31 | Corporate Calendar 2027 & Budget FY2027: approval | Agnes/Board | Awaiting Feedback |
-| 2027-01-15 | Draft AWI Membership Agreement | Moses | Not Started |
-| 2027-01-15 | Draft AWI Terms & Conditions | Moses | Not Started |
-| 2027-01-15 | Draft AWI Confidentiality Agreement (NDA) | Moses | Not Started |
-| 2027-01-15 | Investment strategy paper: board decision on four options | Agnes/Board | Awaiting Feedback |
-| 2027-01-31 | Investor portal go-live / cutover | Moses | Not Started |
-| 2027-01-31 | Reconcile member contributions 2018-2026 | Moses | Not Started |
-| 2027-01-31 | CMA investor verification: implement record updates | Moses | Awaiting Feedback |
-| 2027-02-28 | Finalise policies and governance stack to approved versions | Moses | In Progress |
-| 2027-03-31 | Investor portal: post-launch modules (M-PESA payments, notifications) | Moses | Not Started |
 
 ## Work done
 
@@ -89,6 +61,7 @@ Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting
 | 2026-06-20 | PandaDoc Workflow Guide | Delivered |
 | 2026-06-20 | Proposal for the AWIVEST Investor Portal | Delivered |
 | 2026-06-20 | AWI Investment Contributions 2018 to date (workbook) | Delivered |
+| 2026-06-20 | Other tasks assigned by the Chairlady (ongoing) | Ongoing |
 | 2026-06-23 | AWIVEST Investor Portal - Request for 10-Minute User Flow Review | Delivered |
 | 2026-06-25 | Website content amendments (Shareholders wording, generic ribbon, alignment) | Delivered |
 | 2026-06-25 | GoDaddy Advanced Email Security warning - explanation | Delivered |
@@ -130,6 +103,7 @@ Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting
 | 2026-08-19 | KOFISI Riverside Drive - office secured | Completed |
 | 2026-08-23 | AWIVEST Quote for Legal Services - Fund Management Business | Delivered |
 | 2026-08-25 | KOFISI Keystone Park onboarding & registration visit | Completed |
+| 2026-08-25 | KOFISI office management (ongoing) | Ongoing |
 | 2026-08-28 | AWIVEST - KOFISI Keystone Park Onboarding & Registration Visit Report | Delivered |
 | 2026-08-29 | AWI Company Policies & Membership Documents - Verification | Delivered - awaiting feedback |
 | 2026-09-06 | Investor Portal System Documentation, User Guide and Board Walkthrough | Delivered |
@@ -155,8 +129,12 @@ Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting
 | 2026-11-28 | AWIVEST Investment Strategy Paper | Delivered - awaiting feedback |
 | 2026-11-30 | AWIVEST 2026 Draft Reports and Treasurer Data Request | Delivered - awaiting feedback |
 | 2026-11-30 | Members Portal ready for go-live - pending Chairlady approval | Ready - pending approval |
-| 2026-12-01 | AWIVEST Website Prototype | Delivered - awaiting feedback |
+| 2026-12-01 | AWIVEST Website Prototype (redesign) | Delivered - awaiting feedback |
+| 2026-12-01 | awivest.com rebuild started (github.com/moselanto/awivest.com) | Completed |
+| 2026-12-02 | Website speed and security optimisation (staging) | Completed |
+| 2026-12-03 | Prototype replicated on staging (staging.awivest.com) | Ready - pending approval |
 | 2026-12-06 | Website redesign release r5, SEO and go-live checklist | Ready - pending approval |
+| 2026-12-06 | SEO, AEO, GEO and schema on the live site (awivest.com) | Completed |
 | 2026-12-07 | Website preview updated and KOFISI end-of-year party RSVP | Completed |
 | 2026-12-07 | Social media banners (ongoing) | Ongoing |
 

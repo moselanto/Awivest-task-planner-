@@ -173,7 +173,7 @@ def build_xlsx():
     rr=13+len(pb); RG.write(rr,0,'Readiness:',bold); RG.write_formula(rr,1,f'=COUNTIF(D13:D{12+len(pb)},"Verified")/COUNTA(D13:D{12+len(pb)})',F(num_format='0%',bold=True,font_color=MAG))
     rr+=2; RG.merge_range(rr,0,rr,5,'3. KOFISI OFFICE - ONBOARDING COMPLETED (Keystone Park, 25 Aug 2026); renewal addendum to 18 Feb 2027 pending signature',F(bold=True,font_color='white',bg_color=PUR,font_size=11))
     for c,h in enumerate(['Ref','Item','Owner','Status','Notes','']): RG.write(rr+1,c,h,hdr)
-    kf=[("KF-01","Onboarding & registration","Moses","Done","25 Aug 2026"),("KF-02","Company documents submitted","Moses","Done","25 Aug 2026"),("KF-03","Office space & desks confirmed","Moses","Done","25 Aug 2026"),("KF-04","Biometric access","Moses","Done","25 Aug 2026"),("KF-05","Deposit + 3 months' rent","Agnes","Done","Paid Aug 2026"),("KF-06","Renewal addendum (17 Nov 2026 - 18 Feb 2027)","Agnes","Pending","Awaiting signature"),("KF-07","Approved members' list to KOFISI","Moses","Pending",""),("KF-08","AWIVEST logo files for KOFISI screens","Moses","Pending","")]
+    kf=[("KF-01","Onboarding & registration","Moses","Done","25 Aug 2026"),("KF-02","Company documents submitted","Moses","Done","25 Aug 2026"),("KF-03","Office space & desks confirmed","Moses","Done","25 Aug 2026"),("KF-04","Biometric access","Moses","Done","25 Aug 2026"),("KF-05","Deposit + 3 months' rent","Agnes","Done","Paid Aug 2026"),("KF-06","Renewal addendum (17 Nov 2026 - 18 Feb 2027)","Agnes","Pending","Awaiting signature"),("KF-07","Approved members' list to KOFISI","Moses","Pending",""),("KF-08","AWIVEST logo files for KOFISI screens","Moses","Pending",""),("KF-09","Ongoing office management: regular visits and checks, mail, receipts, rent reminders, events","Moses","Ongoing","Since Aug 2026")]
     for i,row in enumerate(kf): RG.write_row(rr+2+i,0,list(row)+[''],cell)
     for c,w in zip(range(6),[8,46,16,12,30,4]): RG.set_column(c,c,w)
     # Services
@@ -325,6 +325,8 @@ def build_docx():
      ("Governance and compliance: ","Business Plan 2026-2031, Governance & Investment Framework, Data Protection Policy, AML/KYC policy and response to the CMA's proposed investor verification rules."),
      ("Strategy and investment: ","NSE road map analysis, corporate structure presentation for the NSE meeting, Special Funds decision workbook, investment strategy options paper, and online Investment Calculator and Fund Scenario Planner."),
      ("Operations: ","three Safaricom corporate lines, company email accounts, office secured at KOFISI, Google Drive records structure, M-PESA Paybill application prepared."),
+     ("Website: ","redesigned prototype, full rebuild on staging and SEO, AEO, GEO and schema on the live site; ready to go live on the Chairlady's approval."),
+     ("Office: ","KOFISI office managed on AWIVEST's behalf, with regular checks and coordination, plus other tasks assigned by the Chairlady."),
      ("Reporting: ","Annual, Financial and Welfare Reports 2026, Expense Register, Corporate Calendar 2027 and Budget FY2027.")]: bullet(b,a)
     table(['Workstream','Deliverables','Share'],[[w,cw[w],f"{cw[w]/len(D):.0%}"] for w in W]+[["Total",len(D),"100%"]],[10,3.3,3.3])
     # ---- 2 Background & scope
@@ -348,29 +350,41 @@ def build_docx():
     doc.add_heading('3.3 Module status',2)
     table(['ID','Module','Status','Complete'],[[p[0],p[1],p[3],f"{p[4]:.0%}"] for p in P],[1.6,9.4,3.4,2.2])
     # ---- 4 Registrations
-    doc.add_heading('4. Corporate registrations',1)
-    table(['Registration','Status','Detail'],[["Safaricom corporate lines","Completed","Three corporate postpaid lines registered, collected, configured and active (2 Aug 2026)."],["M-PESA Paybill (AWIVEST ENTERPRISES LIMITED)","Pending","Application pack prepared (application form, authorisation form, tariff, BOF1, board resolution). Awaiting signed forms, director IDs/KRA PINs, current CR12 and bank letter from the directors."],["KOFISI office","Completed / renewal pending","Office secured at KOFISI; onboarding at Keystone Park on 25 Aug 2026; renewal addendum to 18 Feb 2027 awaiting signature."],["Company email","Completed","Four awivest.com accounts with setup guide (2 Aug 2026)."]],[4.6,3,9])
+    doc.add_heading('4. AWIVEST website redesign (December 2026)',1)
+    para('The AWIVEST website has been redesigned in three stages: an approved-style prototype shared with the Chairlady for review, a full WordPress rebuild that replicates the prototype on a staging site, and search optimisation of the live site. The staging site moves to awivest.com as soon as the Chairlady approves the prototype.')
+    table([],[["Prototype (for review)","awivest.com/preview-d973dd74/?v=1207 - shared with the Chairlady for review on phone and desktop; requested changes applied (latest version 7 Dec 2026)"],["Rebuild (code)","github.com/moselanto/awivest.com - lightweight parent and child theme replicating the prototype; AWIVEST Core security and performance plugin; hardened Investor Portal and Calculator plugins; full documentation and security audit"],["Staging site","staging.awivest.com - all pages built and verified; ready to move to the live domain"],["Live site","awivest.com - SEO, AEO (answer-engine), GEO (generative-engine) optimisation and structured data (schema) completed"],["Status","Ready - waiting for the Chairlady's go-ahead on the prototype, then staging moves to live"]],[3.6,13],hdr=False,size=9.5)
+    doc.add_heading('Work completed on the website',2)
+    for bb in ["Prototype designed and refined through several review rounds (new headings, Alternative Assets, wording and layout changes requested by the Chairlady).",
+               "Prototype ported into a WordPress child theme: Home, About, Investments, Events, Gallery, Contact (with WPForms) and Investor Portal pages; legacy Conferences and Wealth Summit 25 pages preserved pixel-identical to live.",
+               "Speed: critical CSS, WebP images, lazy loading and asset trimming - mobile load time on heavy pages cut from about 7 seconds to about 4 seconds, page weight 2.8 MB to 2.0 MB, layout shift on Contact eliminated, icon fonts cut from 1,045 KB to 6 KB.",
+               "Security: hardened HTTPS and security headers behind Sucuri, staging guard, protected inventory endpoint for monthly update checks.",
+               "Search visibility on the live site: SEO (titles, meta, sitemap), AEO for answer engines, GEO for AI search assistants (including llms.txt) and schema structured data for the organisation, pages and events."]: bullet(bb)
+    doc.add_heading('Next steps',2)
+    for bb in ["Chairlady approves the prototype.","Move staging.awivest.com to awivest.com (with backup and rollback plan).","Post-launch checks: links, forms, speed, Search Console and schema validation."]: bullet(bb)
+
+    doc.add_heading('5. Corporate registrations and office',1)
+    table(['Registration','Status','Detail'],[["Safaricom corporate lines","Completed","Three corporate postpaid lines registered, collected, configured and active (2 Aug 2026)."],["M-PESA Paybill (AWIVEST ENTERPRISES LIMITED)","Pending","Application pack prepared (application form, authorisation form, tariff, BOF1, board resolution). Awaiting signed forms, director IDs/KRA PINs, current CR12 and bank letter from the directors."],["KOFISI office","Completed / ongoing management","Office secured at KOFISI; onboarding at Keystone Park on 25 Aug 2026. Moses is AWIVEST's point of contact at KOFISI: regular office visits and checks, mail and deliveries, ETR receipts, rent reminders, renewals and events. Renewal addendum to 18 Feb 2027 awaiting signature."],["Company email","Completed","Four awivest.com accounts with setup guide (2 Aug 2026)."]],[4.6,3,9])
     # ---- 5 by workstream
-    doc.add_heading('5. Work done by workstream',1)
+    doc.add_heading('6. Work done by workstream',1)
     for i,w in enumerate(W):
-        doc.add_heading(f'5.{i+1} {w}',2)
+        doc.add_heading(f'6.{i+1} {w}',2)
         table(['Date','Deliverable','Description and outcome','Status'],[[fmt(x['date']),x['title'],x['description'],x['status']] for x in D if x['workstream']==w],[2.2,4.6,7.3,2.5],size=8.5)
     # ---- 6 timeline
-    doc.add_heading('6. Monthly timeline',1)
+    doc.add_heading('7. Monthly timeline',1)
     m=collections.OrderedDict()
     for x in D: m.setdefault(dt.datetime.strptime(x['date'],'%Y-%m-%d').strftime('%B %Y'),[]).append(x['title'])
     table(['Month','Items','Highlights'],[[k,len(v),'; '.join(v[:4])+(' and more' if len(v)>4 else '')] for k,v in m.items()],[3,1.4,12.2],size=8.5)
     # ---- 7 payments
-    doc.add_heading('7. Payments and engagement',1)
+    doc.add_heading('8. Payments and engagement',1)
     table([],[["Invoice","INV-1427, 16 October 2026 - Professional Services Fee"],["Amount","KES 75,000.00 received in full on 15 October 2026; balance due KES 0.00"],["Note","As instructed by the Chairlady, the amount is to be refunded and credited to her investment account (Treasurer's records)."],["Engagement","Paid pending formalisation; the proposed monthly retainer awaits members' approval."]],[3.6,13],hdr=False,size=9.5)
     # ---- 8 open items
-    doc.add_heading('8. Open items and next steps',1)
+    doc.add_heading('9. Open items and next steps',1)
     op=[t for t in T if t['status']!='Done & Delivered']
     table(['Task','Owner','Due','Status'],[[t['title'],t['owner'],fmt(t['due']),t['status']] for t in sorted(op,key=lambda t:t['due'])],[9.2,3,2.2,2.2],size=8.5)
     doc.add_heading('Recommendations',2)
     for a,b in [("Approve the Members Portal for go-live: ","complete the Chairlady's acceptance test and adopt the Membership Agreement, T&Cs and NDA so members can be onboarded in January 2027."),("Close the M-PESA Paybill: ","directors to sign and submit the outstanding documents; Paybill then enables online contributions in the portal."),("Finalise year-end reporting: ","confirm exiting members' payouts and the Treasurer's year-end data so the 2026 reports can be closed at 31 December."),("Approve the website and adopt policies: ","publish the improved website and adopt the governance stack by board resolution."),("Formalise the engagement: ","agree the retainer so support continues on a defined basis.")]: bullet(b,a)
     # ---- 9 conclusion
-    doc.add_heading('9. Conclusion',1)
+    doc.add_heading('10. Conclusion',1)
     para('Thank you, Dr. Agnes, for the trust and the opportunity to support AWI throughout 2026. AWIVEST now has a modern members\' portal, reconciled records, a full governance framework, registered corporate lines and a clear investment toolkit. The priority for the coming weeks is to complete the approvals listed above and take the portal and website live.')
     para('The live Task Planner and the GitHub repository will be updated weekly so progress is always visible. I would be glad to walk you through this report at your convenience.')
     doc.add_heading('Sign-off',2)
