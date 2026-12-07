@@ -1,0 +1,58 @@
+name: Build report and planner
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "assets/**"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-report-planner
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Build Word report, Excel planner, planner.json and README
+        run: python scripts/build.py
+
+      - name: Commit rebuilt files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add docs/AWIVEST-Report-of-Work-Done.docx docs/AWIVEST-Task-Planner.xlsx data/planner.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Auto-build: report and planner updated [skip ci]"
+            git push
+          fi
+
+      - name: Publish to the 'latest' release (stable download links)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest \
+            docs/AWIVEST-Report-of-Work-Done.docx \
+            docs/AWIVEST-Task-Planner.xlsx \
+            --title "AWIVEST Report and Task Planner (latest)" \
+            --notes "Rebuilt automatically from the repository data on $(TZ=Africa/Nairobi date '+%d %B %Y %H:%M') EAT." \
+            --latest

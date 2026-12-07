@@ -1,34 +1,40 @@
 <p align="center"><img src="assets/awi-logo.png" alt="African Women Investors" height="90"></p>
 
-<h1 align="center">AWIVEST Task Planner 2026</h1>
-<p align="center"><b>Report of work done, forward plan and document register</b><br>
-Awivest Enterprises Limited (African Women Investors)<br>
-Prepared by Moses Njeru Munyi for Dr. Agnes Odinga, Founder &amp; Chairlady<br>
-Version 2.0 &middot; 7 December 2026 &middot; Period: January - December 2026</p>
+<h1 align="center">AWIVEST Task Planner</h1>
+<p align="center"><b>Report of work done, forward plan and document register</b><br>Awivest Enterprises Limited (African Women Investors)<br>Prepared by Moses Njeru Munyi for Dr. Agnes Odinga, Founder &amp; Chairlady<br>Last rebuilt automatically: 7 December 2026</p>
 
----
+## Download the latest versions
 
-## Contents
-1. [At a glance](#at-a-glance)
-2. [Key documents](#key-documents)
-3. [Members Portal](#members-portal)
-4. [Corporate registrations](#corporate-registrations)
-5. [Work done by month](#work-done-by-month)
-6. [Open items](#open-items)
-7. [Document register](#document-register)
-8. [Repository structure](#repository-structure)
-9. [How to use and update](#how-to-use-and-update)
+These files are rebuilt automatically every time the data in this repository changes, so the links below always give the current version.
+
+| File | Download |
+|---|---|
+| Report of Work Done (Word) | [Download](https://github.com/moselanto/Awivest-task-planner-/releases/latest/download/AWIVEST-Report-of-Work-Done.docx) &middot; [view in repo](docs/AWIVEST-Report-of-Work-Done.docx) |
+| Task Planner (Excel) | [Download](https://github.com/moselanto/Awivest-task-planner-/releases/latest/download/AWIVEST-Task-Planner.xlsx) &middot; [view in repo](docs/AWIVEST-Task-Planner.xlsx) |
+| Interactive web planner | [index.html](index.html) (or the GitHub Pages site) |
+
+## How to update (everything else rebuilds itself)
+
+1. Edit a file in `data/` on GitHub (pencil icon) or in Excel, then commit:
+   - `data/deliverables.csv` - add a row for each new submission
+   - `data/tasks.csv` - change task status, dates, owners; add new tasks
+   - `data/portal-modules.csv` - members portal progress
+   - `data/document-register.csv` - add files you put under `deliverables/`
+   - `data/config.json` - workstreams and service lines
+2. The **Build report and planner** action runs automatically (Actions tab, about 1 minute).
+3. It rebuilds the Word report, the Excel planner, `data/planner.json` and this README, commits them, and publishes them to the **latest** release, so the download links above update.
+
+Status values for tasks: `Not Started`, `In Progress`, `Draft Shared`, `Awaiting Feedback`, `Blocked`, `Done & Delivered`.
 
 ## At a glance
 
 | Measure | Value |
 |---|---|
-| Deliverables, Jan - Dec 2026 | **77** |
+| Deliverables, 2026 | **77** |
 | Files in this repository (`deliverables/`) | **66** |
-| Files withheld (sensitive, held in the Content Library) | 19 |
-| Members Portal | Built Jun - Nov 2026 &middot; **ready, pending the Chairlady's approval** |
-| Safaricom corporate lines | **Completed** &middot; 3 lines registered and active |
-| M-PESA Paybill | **Pending** &middot; awaiting directors' documents |
+| Files withheld (sensitive, held privately) | 19 |
+| Open tasks | 28 |
+| Members Portal build | 91% |
 
 | Workstream | Deliverables |
 |---|---|
@@ -39,49 +45,40 @@ Version 2.0 &middot; 7 December 2026 &middot; Period: January - December 2026</p
 | Operations & Administration | 19 |
 | Website, Branding & Communications | 10 |
 
-## Key documents
+## Open tasks
 
-| Document | Format |
-|---|---|
-| [Report of Work Done 2026](docs/AWIVEST%20Report%20of%20Work%20Done%202026.docx) | Word, editable |
-| [AWIVEST Task Planner 2026](docs/AWIVEST%20Task%20Planner%202026.xlsx) | Excel: dashboard, live charts, planner with timeline, work log, portal, registrations, document register |
-| [Interactive web planner](index.html) | HTML (enable GitHub Pages) |
-| [Original AWI Task Tracker](docs/AWI%20TASK%20TRACKER%20(original,%20Jul-Aug%202026).xlsx) | Excel, for reference |
+| Due | Task | Owner | Status |
+|---|---|---|---|
+| 2026-12-08 | KOFISI end-of-year party RSVP (11 Dec) | Moses | In Progress |
+| 2026-12-09 | Report of Work Done (June-December 2026) | Moses | Draft Shared |
+| 2026-12-11 | Agnes: confirm exiting members' payouts | Agnes | Awaiting Feedback |
+| 2026-12-11 | Website prototype: Agnes review on phone and desktop | Agnes | Awaiting Feedback |
+| 2026-12-11 | Meeting with Mercy's photography team on social media | Agnes/Moses | Not Started |
+| 2026-12-11 | KOFISI renewal: sign addendum (to 18 Feb 2027) and settle INV-30260 | Agnes | Awaiting Feedback |
+| 2026-12-18 | Treasurer: provide year-end data (Treasurer Data Request 2026) | Agnes/Treasurer | Awaiting Feedback |
+| 2026-12-18 | Social media banners - December/holiday series | Moses | In Progress |
+| 2026-12-18 | KOFISI: submit approved members' list and logo files for screens | Moses | Not Started |
+| 2026-12-18 | Investor portal: Agnes real-account test | Agnes | Awaiting Feedback |
+| 2026-12-18 | Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details | Agnes | Awaiting Feedback |
+| 2026-12-18 | Collect corporate phone from William & keep line active | Moses | In Progress |
+| 2026-12-23 | Website go-live (publish improved site) | Moses | Not Started |
+| 2026-12-31 | Finalise Annual, Financial & Welfare Reports 2026 after review | Moses | In Progress |
+| 2026-12-31 | M-PESA Paybill: directors complete outstanding documents | Agnes/Directors | Blocked |
+| 2026-12-31 | Special Funds Workbook: feedback and shortlist | Agnes | Awaiting Feedback |
+| 2026-12-31 | Fund Scenario Planner: calibrate with fund value, split, fees | Agnes/Moses | Awaiting Feedback |
+| 2026-12-31 | Engagement terms: KES 35,000/month retainer approval | Agnes/Members | Awaiting Feedback |
+| 2026-12-31 | Corporate Calendar 2027 & Budget FY2027: approval | Agnes/Board | Awaiting Feedback |
+| 2027-01-15 | Draft AWI Membership Agreement | Moses | Not Started |
+| 2027-01-15 | Draft AWI Terms & Conditions | Moses | Not Started |
+| 2027-01-15 | Draft AWI Confidentiality Agreement (NDA) | Moses | Not Started |
+| 2027-01-15 | Investment strategy paper: board decision on four options | Agnes/Board | Awaiting Feedback |
+| 2027-01-31 | Investor portal go-live / cutover | Moses | Not Started |
+| 2027-01-31 | Reconcile member contributions 2018-2026 | Moses | Not Started |
+| 2027-01-31 | CMA investor verification: implement record updates | Moses | Awaiting Feedback |
+| 2027-02-28 | Finalise policies and governance stack to approved versions | Moses | In Progress |
+| 2027-03-31 | Investor portal: post-launch modules (M-PESA payments, notifications) | Moses | Not Started |
 
-## Members Portal
-
-- **Repository:** [awiportal/membersportal](https://github.com/awiportal/membersportal) (private)
-- **Test site:** membersportal-lac.vercel.app (moves to investors-portal.awivest.com at launch)
-- **Built:** June - November 2026 (plugin v1 in June; standalone Next.js + Supabase portal from 16 July)
-- **Status:** ready for go-live, pending the Chairlady's acceptance test, Terms &amp; Conditions and NDA
-
-| Module | Status |
-|---|---|
-| Member login & registration (password + emailed code) | Completed |
-| Group and institution registration | Completed |
-| Onboarding wizard & KYC uploads | Completed |
-| Investor dashboard, portfolio & statements (PDF) | Completed |
-| Contributions, dividends, goals & planning | Completed |
-| Withdrawals (review / decide / pay, atomic payout) | Completed |
-| Staff console: approvals, KYC review, member register | Completed |
-| In-house e-signature & signing chain | Completed |
-| Reports & CSV/XLSX exports, fund data | Completed |
-| Security: RLS, MFA, audit log, rate limits, CSP | Completed |
-| Notifications & email (Resend) | Completed |
-| Meetings (live video), welfare, forms, opportunities | Completed |
-| Chairlady acceptance test & go-live (DNS cutover) | Pending approval |
-| M-PESA (Daraja) payments | Planned |
-
-## Corporate registrations
-
-| Registration | Status | Notes |
-|---|---|---|
-| Safaricom corporate lines | Completed | 3 corporate postpaid lines registered, configured and active (2 Aug 2026) |
-| M-PESA Paybill | Pending | Pack prepared 2-3 Aug 2026; awaiting signed forms, IDs/KRA PINs, CR12 and bank letter from directors |
-| KOFISI office | Completed | Onboarding at Keystone Park 25 Aug 2026; renewal addendum to 18 Feb 2027 awaiting signature |
-| Company email | Completed | Four awivest.com accounts and setup guide (2 Aug 2026) |
-
-## Work done by month
+## Work done
 
 | Date | Deliverable | Status |
 |---|---|---|
@@ -163,42 +160,9 @@ Version 2.0 &middot; 7 December 2026 &middot; Period: January - December 2026</p
 | 2026-12-07 | Website preview updated and KOFISI end-of-year party RSVP | Completed |
 | 2026-12-07 | Social media banners (ongoing) | Ongoing |
 
-## Open items
-
-| Due | Task | Owner | Status |
-|---|---|---|---|
-| 2026-12-08 | KOFISI end-of-year party RSVP (11 Dec) | Moses | In Progress |
-| 2026-12-09 | Report of Work Done (June-December 2026) | Moses | Draft Shared |
-| 2026-12-11 | Agnes: confirm exiting members' payouts | Agnes | Awaiting Feedback |
-| 2026-12-11 | Website prototype: Agnes review on phone and desktop | Agnes | Awaiting Feedback |
-| 2026-12-11 | Meeting with Mercy's photography team on social media | Agnes/Moses | Not Started |
-| 2026-12-11 | KOFISI renewal: sign addendum (to 18 Feb 2027) and settle INV-30260 | Agnes | Awaiting Feedback |
-| 2026-12-18 | Treasurer: provide year-end data (Treasurer Data Request 2026) | Agnes/Treasurer | Awaiting Feedback |
-| 2026-12-18 | Social media banners - December/holiday series | Moses | In Progress |
-| 2026-12-18 | KOFISI: submit approved members' list and logo files for screens | Moses | Not Started |
-| 2026-12-18 | Investor portal: Agnes real-account test | Agnes | Awaiting Feedback |
-| 2026-12-18 | Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details | Agnes | Awaiting Feedback |
-| 2026-12-18 | Collect corporate phone from William & keep line active | Moses | In Progress |
-| 2026-12-23 | Website go-live (publish improved site) | Moses | Not Started |
-| 2026-12-31 | Finalise Annual, Financial & Welfare Reports 2026 after review | Moses | In Progress |
-| 2026-12-31 | M-PESA Paybill: directors complete outstanding documents | Agnes/Directors | Blocked |
-| 2026-12-31 | Special Funds Workbook: feedback and shortlist | Agnes | Awaiting Feedback |
-| 2026-12-31 | Fund Scenario Planner: calibrate with fund value, split, fees | Agnes/Moses | Awaiting Feedback |
-| 2026-12-31 | Engagement terms: KES 35,000/month retainer approval | Agnes/Members | Awaiting Feedback |
-| 2026-12-31 | Corporate Calendar 2027 & Budget FY2027: approval | Agnes/Board | Awaiting Feedback |
-| 2027-01-15 | Draft AWI Membership Agreement | Moses | Not Started |
-| 2027-01-15 | Draft AWI Terms & Conditions | Moses | Not Started |
-| 2027-01-15 | Draft AWI Confidentiality Agreement (NDA) | Moses | Not Started |
-| 2027-01-15 | Investment strategy paper: board decision on four options | Agnes/Board | Awaiting Feedback |
-| 2027-01-31 | Investor portal go-live / cutover | Moses | Not Started |
-| 2027-01-31 | Reconcile member contributions 2018-2026 | Moses | Not Started |
-| 2027-01-31 | CMA investor verification: implement record updates | Moses | Awaiting Feedback |
-| 2027-02-28 | Finalise policies and governance stack to approved versions | Moses | In Progress |
-| 2027-03-31 | Investor portal: post-launch modules (M-PESA payments, notifications) | Moses | Not Started |
-
 ## Document register
 
-Every file sent to the Chairlady in 2026, by email date. Files marked *withheld* contain identity documents, member-level financial data, bank details or internal minutes and are not published here because this repository is public.
+Files marked *withheld* contain identity documents, member-level financial data, bank details or internal minutes and are not published here.
 
 | Date | Email / deliverable | File |
 |---|---|---|
@@ -206,20 +170,20 @@ Every file sent to the Chairlady in 2026, by email date. Files marked *withheld*
 | 2026-03-01 | Re: Thank you Card | [Lilly Richards Thank You Card.pdf](deliverables/2026-03-01%20Re%20Thank%20you%20Card/Lilly%20Richards%20Thank%20You%20Card.pdf) |
 | 2026-06-20 | Proposal for the AWIVEST Investor Portal | [AWIVEST_Investor_Portal_Proposal.pdf](deliverables/2026-06-20%20Proposal%20for%20the%20AWIVEST%20Investor%20Portal/AWIVEST_Investor_Portal_Proposal.pdf) |
 | 2026-06-20 | PandaDoc Workflow Guide | [PandaDoc Workflow.pdf](deliverables/2026-06-20%20PandaDoc%20Workflow%20Guide/PandaDoc%20Workflow.pdf) |
-| 2026-06-27 | AWIVEST Investor Portal - Ready for Your Review (Live Demo, Documentation and Next Steps) | [awivest-manual.pdf](deliverables/2026-06-27%20AWIVEST%20Investor%20Portal%20-%20Ready%20for%20Your%20Review%20%28Live%20Demo,%20Documentat/awivest-manual.pdf) |
+| 2026-06-27 | AWIVEST Investor Portal - Ready for Your Review (Live Demo, Documentation and Next Steps) | [awivest-manual.pdf](deliverables/2026-06-27%20AWIVEST%20Investor%20Portal%20-%20Ready%20for%20Your%20Review%20%28Live%20Demo%2C%20Documentat/awivest-manual.pdf) |
 | 2026-06-28 | Idea Proposal: An Integrated Investment & Member Management System for AWIVEST | [Integrated Investment & Member Management System for AWIVEST.pdf](deliverables/2026-06-28%20Idea%20Proposal%20An%20Integrated%20Investment%20%26%20Member%20Management%20System%20for/Integrated%20Investment%20%26%20Member%20Management%20System%20for%20AWIVEST.pdf) |
 | 2026-06-29 | AWI- GoDaddy Spend by Year (2018-2026) | [AWI - GoDaddy Spend by Year.pdf](deliverables/2026-06-29%20AWI-%20GoDaddy%20Spend%20by%20Year%20%282018-2026%29/AWI%20-%20GoDaddy%20Spend%20by%20Year.pdf) |
 | 2026-06-29 | GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026 | [AllReceipts_export.csv](deliverables/2026-06-29%20GoDaddy%20Hosting%20%26%20Domain%20Records%20-%20Full%20Analysis%202008%20to%202026/AllReceipts_export.csv) |
 | 2026-06-29 | AWI- GoDaddy Spend by Year (2018-2026) | [Godaddy_AWI Master File.xlsx](deliverables/2026-06-29%20AWI-%20GoDaddy%20Spend%20by%20Year%20%282018-2026%29/Godaddy_AWI%20Master%20File.xlsx) |
 | 2026-06-29 | GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026 | [godaddy_full_report.pdf](deliverables/2026-06-29%20GoDaddy%20Hosting%20%26%20Domain%20Records%20-%20Full%20Analysis%202008%20to%202026/godaddy_full_report.pdf) |
 | 2026-06-29 | GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026 | [godaddy_master.xlsx](deliverables/2026-06-29%20GoDaddy%20Hosting%20%26%20Domain%20Records%20-%20Full%20Analysis%202008%20to%202026/godaddy_master.xlsx) |
-| 2026-07-03 | AWIVEST Investor Documentation Framework - Overview and Roadmap | [AWIVEST-—-Complete-Investor-Lifecycle-Documentation-Suite.pdf](deliverables/2026-07-03%20AWIVEST%20Investor%20Documentation%20Framework%20-%20Overview%20and%20Roadmap/AWIVEST-—-Complete-Investor-Lifecycle-Documentation-Suite.pdf) |
+| 2026-07-03 | AWIVEST Investor Documentation Framework - Overview and Roadmap | [AWIVEST-—-Complete-Investor-Lifecycle-Documentation-Suite.pdf](deliverables/2026-07-03%20AWIVEST%20Investor%20Documentation%20Framework%20-%20Overview%20and%20Roadmap/AWIVEST-%E2%80%94-Complete-Investor-Lifecycle-Documentation-Suite.pdf) |
 | 2026-07-03 | AWIVEST System — Cost & Investment (for our discussion) | [AWIVEST_Cost_and_Investment_Proposal.pdf](deliverables/2026-07-03%20AWIVEST%20System%20-%20Cost%20%26%20Investment%20%28for%20our%20discussion%29/AWIVEST_Cost_and_Investment_Proposal.pdf) |
-| 2026-07-03 | Digitising AWIVEST — A Complete System, with a Members' Portal | [AWIVEST_Digital_Transformation_Master_Proposal.pdf](deliverables/2026-07-03%20Digitising%20AWIVEST%20-%20A%20Complete%20System,%20with%20a%20Members'%20Portal/AWIVEST_Digital_Transformation_Master_Proposal.pdf) |
+| 2026-07-03 | Digitising AWIVEST — A Complete System, with a Members' Portal | [AWIVEST_Digital_Transformation_Master_Proposal.pdf](deliverables/2026-07-03%20Digitising%20AWIVEST%20-%20A%20Complete%20System%2C%20with%20a%20Members%27%20Portal/AWIVEST_Digital_Transformation_Master_Proposal.pdf) |
 | 2026-07-03 | AWIVEST Investor Documentation Framework - Overview and Roadmap | [AWIVEST_Documentation_Tracker.xlsx](deliverables/2026-07-03%20AWIVEST%20Investor%20Documentation%20Framework%20-%20Overview%20and%20Roadmap/AWIVEST_Documentation_Tracker.xlsx) |
-| 2026-07-03 | Digitising AWIVEST — A Complete System, with a Members' Portal | [AWIVEST_Implementation_Timeline_Gantt.pdf](deliverables/2026-07-03%20Digitising%20AWIVEST%20-%20A%20Complete%20System,%20with%20a%20Members'%20Portal/AWIVEST_Implementation_Timeline_Gantt.pdf) |
+| 2026-07-03 | Digitising AWIVEST — A Complete System, with a Members' Portal | [AWIVEST_Implementation_Timeline_Gantt.pdf](deliverables/2026-07-03%20Digitising%20AWIVEST%20-%20A%20Complete%20System%2C%20with%20a%20Members%27%20Portal/AWIVEST_Implementation_Timeline_Gantt.pdf) |
 | 2026-07-03 | AWIVEST Investor Documentation Framework - Overview and Roadmap | [AWIVEST_Investor_Journey_Flowchart.pdf](deliverables/2026-07-03%20AWIVEST%20Investor%20Documentation%20Framework%20-%20Overview%20and%20Roadmap/AWIVEST_Investor_Journey_Flowchart.pdf) |
-| 2026-07-03 | Digitising AWIVEST — A Complete System, with a Members' Portal | [AWIVEST_Project_Checklist.pdf](deliverables/2026-07-03%20Digitising%20AWIVEST%20-%20A%20Complete%20System,%20with%20a%20Members'%20Portal/AWIVEST_Project_Checklist.pdf) |
+| 2026-07-03 | Digitising AWIVEST — A Complete System, with a Members' Portal | [AWIVEST_Project_Checklist.pdf](deliverables/2026-07-03%20Digitising%20AWIVEST%20-%20A%20Complete%20System%2C%20with%20a%20Members%27%20Portal/AWIVEST_Project_Checklist.pdf) |
 | 2026-07-08 | AWIVEST Strategic Growth & Investment Blueprint | [AWI_Business_Plan_2026-2031.docx](deliverables/2026-07-08%20AWIVEST%20Strategic%20Growth%20%26%20Investment%20Blueprint/AWI_Business_Plan_2026-2031.docx) |
 | 2026-07-08 | AWIVEST Strategic Growth & Investment Blueprint | [AWI_Presentation.pptx](deliverables/2026-07-08%20AWIVEST%20Strategic%20Growth%20%26%20Investment%20Blueprint/AWI_Presentation.pptx) |
 | 2026-07-08 | AWIVEST Strategic Growth & Investment Blueprint | [awi_deck_v2.html](deliverables/2026-07-08%20AWIVEST%20Strategic%20Growth%20%26%20Investment%20Blueprint/awi_deck_v2.html) |
@@ -266,18 +230,18 @@ Every file sent to the Chairlady in 2026, by email date. Files marked *withheld*
 | 2026-10-01 | AWI ETR  Invoices – For Accounting Record | Invoice INV-29938 Awivest Enterprises Limited.pdf *(withheld)* |
 | 2026-10-16 | Invoice INV-1427 - Professional Services Payment | AWIVEST Invoice INV-1427.pdf *(withheld)* |
 | 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | AWIVEST Annual Report 2026.docx *(withheld)* |
-| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Budget FY2027.xlsx](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027,%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Budget%20FY2027.xlsx) |
-| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Budget Plan FY2027.docx](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027,%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Budget%20Plan%20FY2027.docx) |
-| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Calendar 2027.ics](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027,%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Calendar%202027.ics) |
-| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Corporate Calendar 2027.docx](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027,%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Corporate%20Calendar%202027.docx) |
+| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Budget FY2027.xlsx](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027%2C%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Budget%20FY2027.xlsx) |
+| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Budget Plan FY2027.docx](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027%2C%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Budget%20Plan%20FY2027.docx) |
+| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Calendar 2027.ics](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027%2C%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Calendar%202027.ics) |
+| 2026-10-23 | AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft) | [AWIVEST Corporate Calendar 2027.docx](deliverables/2026-10-23%20AWIVEST%20Corporate%20Calendar%202027%2C%20Budget%20Plan%20FY2027%20and%20Annual%20Report/AWIVEST%20Corporate%20Calendar%202027.docx) |
 | 2026-11-03 | AWI Special Funds Investment Decision Workbook | [AWI Special Funds Investment Decision Workbook.xlsx](deliverables/2026-11-03%20AWI%20Special%20Funds%20Investment%20Decision%20Workbook/AWI%20Special%20Funds%20Investment%20Decision%20Workbook.xlsx) |
 | 2026-11-10 | Updated Welcome to AWI 2026 Pack for Your Review | [Welcome to AWI 2026.pdf](deliverables/2026-11-10%20Updated%20Welcome%20to%20AWI%202026%20Pack%20for%20Your%20Review/Welcome%20to%20AWI%202026.pdf) |
 | 2026-11-17 | AWIVEST Expense Register 2026 and KOFISI Renewal Follow-up | AWIVEST Expense Register 2026.xlsx *(withheld)* |
-| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_AML_KYC_Policy_Draft.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA's%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_AML_KYC_Policy_Draft.docx) |
-| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_CMA_Action_Plan.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA's%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_CMA_Action_Plan.docx) |
-| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_CMA_Answers_for_Agnes.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA's%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_CMA_Answers_for_Agnes.docx) |
-| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_CMA_Comment_Submission.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA's%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_CMA_Comment_Submission.docx) |
-| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_Member_Declaration_Form.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA's%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_Member_Declaration_Form.docx) |
+| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_AML_KYC_Policy_Draft.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA%27s%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_AML_KYC_Policy_Draft.docx) |
+| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_CMA_Action_Plan.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA%27s%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_CMA_Action_Plan.docx) |
+| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_CMA_Answers_for_Agnes.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA%27s%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_CMA_Answers_for_Agnes.docx) |
+| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_CMA_Comment_Submission.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA%27s%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_CMA_Comment_Submission.docx) |
+| 2026-11-24 | AWIVEST response to CMA's proposed investor verification rules - documents for your review | [AWIVEST_Member_Declaration_Form.docx](deliverables/2026-11-24%20AWIVEST%20response%20to%20CMA%27s%20proposed%20investor%20verification%20rules%20-%20docum/AWIVEST_Member_Declaration_Form.docx) |
 | 2026-11-28 | Minutes of our call, Friday 27 November 2026 | 2026-11-27 AWIVEST Minutes, Chairlady call.docx *(withheld)* |
 | 2026-11-28 | AWIVEST Expense Register 2026 and Expenditure Report (to 28 Nov 2026) | 2026-11-28 AWIVEST Expenditure Report FY2026.pdf *(withheld)* |
 | 2026-11-28 | AWIVEST investment strategy paper for your review | [2026-11-28 AWIVEST Investment Options Board Summary.docx](deliverables/2026-11-28%20AWIVEST%20investment%20strategy%20paper%20for%20your%20review/2026-11-28%20AWIVEST%20Investment%20Options%20Board%20Summary.docx) |
@@ -291,22 +255,14 @@ Every file sent to the Chairlady in 2026, by email date. Files marked *withheld*
 ## Repository structure
 
 ```
-README.md                 this overview
-index.html                interactive web planner (dashboard, board, timeline, work log, portal)
-docs/                     Report of Work Done (Word), Task Planner (Excel), original tracker
-deliverables/             every file sent to the Chairlady, one folder per email (YYYY-MM-DD subject)
-data/                     deliverables.csv, tasks.csv, portal-modules.csv, document-register.csv, planner.json
-assets/                   AWI logo
-CHANGELOG.md              version history
+README.md                  this overview (auto-generated)
+index.html                 interactive web planner
+docs/                      Report of Work Done (Word) and Task Planner (Excel) - auto-generated
+deliverables/              every file sent to the Chairlady, one folder per email
+data/                      source data (CSV + config.json); planner.json is generated
+scripts/build.py           the build script
+.github/workflows/         the automatic build
+assets/                    AWI logo
 ```
 
-## How to use and update
-
-1. **Web planner:** Settings > Pages > Deploy from branch `main` / root. It is then live at `https://moselanto.github.io/Awivest-task-planner-/`.
-2. **Weekly (5 minutes):** log new submissions in the Work Log, save the file under `deliverables/`, update task status in the Task Planner, then commit with a short message.
-3. **Status key:** Not Started 0% &middot; In Progress 50% &middot; Blocked 25% &middot; Draft Shared 65% &middot; Awaiting Feedback 80% &middot; Done &amp; Delivered 100%.
-
-**Brand:** purple `#782B70`, magenta `#EB068C`, lime `#A6CE39`.
-
----
-*Confidential: prepared for AWIVEST internal use. Recommended: make this repository private, then the withheld files can be added.*
+*Confidential: prepared for AWIVEST internal use.*

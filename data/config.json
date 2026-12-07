@@ -1,0 +1,20 @@
+{
+ "workstreams": {
+  "P": "Investor Portal & Digital Systems",
+  "S": "Strategy & Investment Advisory",
+  "G": "Governance, Policy & Legal",
+  "F": "Finance, Reporting & Records",
+  "O": "Operations & Administration",
+  "C": "Website, Branding & Communications"
+ },
+ "services": [
+  "Website & Social Media Management",
+  "Office & Administrative Support",
+  "Graphics & Creative Design",
+  "Research & Reports",
+  "Documentation",
+  "Members' Portal Development",
+  "Workflow Automation",
+  "Systems & Administrative Setup"
+ ]
+}
