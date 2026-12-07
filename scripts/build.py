@@ -49,6 +49,10 @@ def load_data():
     P=[[r['id'],r['module'],r['category'],r['status'],float(r.get('percent_complete') or 0)] for r in _csv('portal-modules.csv')]
     return dict(deliverables=D,tasks=T,services=S,portal=P,workstreams=W)
 
+def load_social():
+    p=os.path.join(DATA,'social-media-posts.csv')
+    return sorted(_csv('social-media-posts.csv'),key=lambda r:r['date']) if os.path.exists(p) else []
+
 def load_register():
     R=[]
     for r in _csv('document-register.csv'):
@@ -188,6 +192,17 @@ def build_xlsx():
     SV.set_column('A:A',5); SV.set_column('B:B',34); SV.set_column('C:C',72); SV.set_column('D:D',14)
     ch=wb.add_chart({'type':'pie'}); ch.add_series({'categories':"='Services Map'!$B$5:$B$12",'values':"='Services Map'!$D$5:$D$12",'data_labels':{'percentage':True},'points':[{'fill':{'color':c}} for c in [PUR,MAG,LIM,DARK,'#B4A7D6','#F4B6D6','#D5E8A8','#7F7F7F']]})
     ch.set_title({'name':'Deliverables by service line','name_font':{'color':PUR,'size':11}}); ch.set_size({'width':560,'height':360}); SV.insert_chart('B18',ch)
+    # Social media register
+    SMP=load_social()
+    SM=wb.add_worksheet('Social Media'); header(SM,'SOCIAL MEDIA POSTS REGISTER - 2026','Every post published on the AWIVEST pages (Facebook, Instagram, LinkedIn, X). Source: data/social-media-posts.csv - add a row for each new post.')
+    SM.write(2,0,'Posts recorded:',bold); SM.write_formula(2,1,'=COUNTA(A6:A1000)',F(bold=True,font_color=MAG,font_size=14))
+    for c,h in enumerate(['Date','Occasion / topic','Platforms','Summary','Source / verification']): SM.write(4,c,h,hdr)
+    for i,p in enumerate(SMP):
+        r=5+i; SM.write_datetime(r,0,d(p['date']),datef); SM.write(r,1,p['occasion'],cellb); SM.write(r,2,p['platforms'],cellc); SM.write(r,3,p['summary'],cell); SM.write(r,4,p['source'],cell)
+    SM.conditional_format(5,4,5+len(SMP),4,{'type':'text','criteria':'containing','value':'confirm','format':wb.add_format({'bg_color':'#FFF2CC'})})
+    SM.conditional_format(5,1,5+len(SMP),1,{'type':'text','criteria':'containing','value':'confirm','format':wb.add_format({'bg_color':'#FFF2CC'})})
+    for c,w_ in zip(range(5),[12,40,16,60,32]): SM.set_column(c,c,w_)
+    SM.freeze_panes(5,0); SM.fit_to_pages(1,0); SM.repeat_rows(4)
     # Document register
     DR=wb.add_worksheet('Document Register'); header(DR,'DOCUMENT REGISTER - FILES IN THE REPOSITORY','Every file submitted to the Chairlady, stored in github.com/moselanto/Awivest-task-planner- under deliverables/.')
     dc=['#','Date sent','Email / deliverable','File name','Repository path']
@@ -245,7 +260,7 @@ def build_xlsx():
         else: G.write(r,1,a,bold); G.write(r,2,b,body)
         r+=1
     G.set_column('A:A',2); G.set_column('B:B',24); G.set_column('C:C',95)
-    order=['Cover & Guide','Dashboard','Task Planner','Work Log','Members Portal','Registrations','Services Map','Document Register','Lists']
+    order=['Cover & Guide','Dashboard','Task Planner','Work Log','Members Portal','Social Media','Registrations','Services Map','Document Register','Lists']
     wb.worksheets_objs.sort(key=lambda s:order.index(s.name)); G.activate(); G.set_first_sheet(); L.hide()
     wb.close(); print('xlsx ok', len(DOCS))
 
@@ -362,6 +377,11 @@ def build_docx():
     doc.add_heading('Next steps',2)
     for bb in ["Chairlady approves the prototype.","Move staging.awivest.com to awivest.com (with backup and rollback plan).","Post-launch checks: links, forms, speed, Search Console and schema validation."]: bullet(bb)
 
+    SMP=load_social()
+    doc.add_heading('Social media management',2)
+    para(f'Moses manages the AWIVEST pages on Facebook, Instagram, LinkedIn and X: designing the graphics, writing the captions and publishing posts for key dates and AWIVEST news. {len(SMP)} posts from January 2026 to date are recorded below; the full register is kept in the Task Planner (Social Media sheet).')
+    table(['Date','Occasion / topic','Platforms','Summary'],[[fmt(p['date']),p['occasion'],p['platforms'],p['summary']] for p in SMP],[2.3,4.6,2.4,7.3],size=8.5)
+
     doc.add_heading('5. Corporate registrations and office',1)
     table(['Registration','Status','Detail'],[["Safaricom corporate lines","Completed","Three corporate postpaid lines registered, collected, configured and active (2 Aug 2026)."],["M-PESA Paybill (AWIVEST ENTERPRISES LIMITED)","Pending","Application pack prepared (application form, authorisation form, tariff, BOF1, board resolution). Awaiting signed forms, director IDs/KRA PINs, current CR12 and bank letter from the directors."],["KOFISI office","Completed / ongoing management","Office secured at KOFISI; onboarding at Keystone Park on 25 Aug 2026. Moses is AWIVEST's point of contact at KOFISI: regular office visits and checks, mail and deliveries, ETR receipts, rent reminders, renewals and events. Renewal addendum to 18 Feb 2027 awaiting signature."],["Company email","Completed","Four awivest.com accounts with setup guide (2 Aug 2026)."]],[4.6,3,9])
     # ---- 5 by workstream
@@ -431,6 +451,7 @@ def build_readme():
     a('   - `data/tasks.csv` - change task status, dates, owners; add new tasks')
     a('   - `data/portal-modules.csv` - members portal progress')
     a('   - `data/document-register.csv` - add files you put under `deliverables/`')
+    a('   - `data/social-media-posts.csv` - add a row for every post published')
     a('   - `data/config.json` - workstreams and service lines')
     a('2. The **Build report and planner** action runs automatically (Actions tab, about 1 minute).')
     a('3. It rebuilds the Word report, the Excel planner, `data/planner.json` and this README, commits them, and publishes them to the **latest** release, so the download links above update.\n')
@@ -440,6 +461,7 @@ def build_readme():
     a(f'| Deliverables, 2026 | **{len(D)}** |')
     a(f'| Files in this repository (`deliverables/`) | **{len(pub)}** |')
     a(f'| Files withheld (sensitive, held privately) | {len(rs)} |')
+    a(f'| Social media posts recorded (`data/social-media-posts.csv`) | {len(load_social())} |')
     a(f'| Open tasks | {sum(1 for t in J["tasks"] if t["status"]!="Done & Delivered")} |')
     a(f'| Members Portal build | {sum(p[4] for p in J["portal"])/max(1,len(J["portal"])):.0%} |\n')
     a('| Workstream | Deliverables |\n|---|---|')
