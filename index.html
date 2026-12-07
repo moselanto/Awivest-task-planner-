@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AWIVEST Task Planner</title>
+<style>
+:root{--pur:#782B70;--mag:#EB068C;--lim:#A6CE39;--dark:#3D1538;--bg:#FAF6F9;--line:#E8DCE6}
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Calibri,Arial,sans-serif;background:var(--bg);color:#222}
+header{background:linear-gradient(90deg,var(--dark),var(--pur));color:#fff;padding:18px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header img{height:52px;background:#fff;border-radius:8px;padding:4px}header h1{margin:0;font-size:22px}header p{margin:2px 0 0;opacity:.85;font-size:13px}
+nav{display:flex;gap:6px;padding:10px 28px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav button{border:0;background:#F1E6EF;color:var(--pur);padding:8px 14px;border-radius:20px;font-weight:600;cursor:pointer}
+nav button.on{background:var(--mag);color:#fff}
+main{padding:20px 28px;max-width:1400px;margin:auto}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-top:4px solid var(--pur);border-radius:10px;padding:12px}
+.kpi b{display:block;font-size:28px;color:var(--pur)}.kpi span{font-size:12px;color:#666;text-transform:uppercase;letter-spacing:.5px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.filters select,.filters input{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.board{display:grid;grid-template-columns:repeat(6,minmax(200px,1fr));gap:10px;overflow-x:auto}
+.col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;min-height:200px}
+.col h3{font-size:13px;margin:4px 4px 8px;color:var(--pur);display:flex;justify-content:space-between}
+.card{border:1px solid var(--line);border-left:4px solid var(--pur);border-radius:8px;padding:8px;margin-bottom:8px;background:#fff;font-size:13px;cursor:grab}
+.card.High{border-left-color:var(--mag)}.card.Low{border-left-color:#bbb}
+.card small{display:block;color:#777;margin-top:4px}.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;margin-top:5px;font-weight:600}
+.Overdue{background:#C00000;color:#fff}.Due{background:#FFC000}.Ontrack{background:var(--lim)}.Done{background:#548235;color:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:13px}
+th{background:var(--pur);color:#fff;text-align:left;padding:8px}td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#FBF5FA}
+.bar{height:8px;background:#eee;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--mag)}
+.gantt{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:10px}
+.grow{display:grid;grid-template-columns:320px 1fr;border-bottom:1px solid var(--line);font-size:12px}.grow>div:first-child{padding:6px 8px}
+.track{position:relative;height:28px}.seg{position:absolute;top:7px;height:14px;border-radius:7px;background:var(--pur)}.seg.done{background:var(--lim)}
+.today{position:absolute;top:0;bottom:0;width:2px;background:var(--mag)}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.panel h3{margin:0 0 10px;color:var(--pur);font-size:15px}
+.hb{display:grid;grid-template-columns:200px 1fr 30px;gap:8px;align-items:center;font-size:12px;margin:5px 0}
+.hidden{display:none}footer{text-align:center;color:#888;font-size:12px;padding:20px}
+.btn{background:var(--pur);color:#fff;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+</style></head><body>
+<header><img src="assets/awi-logo.png" alt="AWI"><div><h1>AWIVEST Task Planner</h1><p>Work done, forward plan and live status &middot; African Women Investors &middot; Prepared by Moses Njeru Munyi</p></div></header>
+<nav id="nav"><button data-v="dash" class="on">Dashboard</button><button data-v="board">Board</button><button data-v="time">Timeline</button><button data-v="log">Work Log</button><button data-v="portal">Portal Build</button></nav>
+<main>
+<section id="dash"><div class="kpis" id="kpis"></div><div class="charts"><div class="panel"><h3>Deliverables per month</h3><div id="cMonth"></div></div><div class="panel"><h3>Deliverables by workstream</h3><div id="cWs"></div></div><div class="panel"><h3>Due in the next 14 days</h3><div id="soon"></div></div></div></section>
+<section id="board" class="hidden"><div class="filters"><select id="fWs"><option value="">All workstreams</option></select><select id="fOwn"><option value="">All owners</option></select><input id="fQ" placeholder="Search tasks"><button class="btn" id="exp">Export tasks (JSON)</button><button class="btn" id="rst">Reset to repository data</button></div><div class="board" id="cols"></div><p style="font-size:12px;color:#777">Drag a card to another column to change its status. Changes are saved in this browser; export and commit to data/planner.json to share.</p></section>
+<section id="time" class="hidden"><div class="gantt" id="gantt"></div></section>
+<section id="log" class="hidden"><div class="filters"><input id="lQ" placeholder="Search deliverables"></div><table><thead><tr><th>Date</th><th>Deliverable</th><th>Workstream</th><th>Service line</th><th>Status</th></tr></thead><tbody id="logb"></tbody></table></section>
+<section id="portal" class="hidden"><div class="panel"><h3>Investor portal modules</h3><div id="pm"></div></div></section>
+</main><footer>AWIVEST &middot; Data source: data/planner.json &middot; Excel version: docs/AWIVEST Task Planner.xlsx</footer>
+<script>
+const STAT=["Not Started","In Progress","Draft Shared","Awaiting Feedback","Blocked","Done & Delivered"],PROG={"Not Started":0,"In Progress":.5,"Draft Shared":.65,"Awaiting Feedback":.8,"Blocked":.25,"Done & Delivered":1};
+let J,T;const $=id=>document.getElementById(id),today=new Date();today.setHours(0,0,0,0);
+const D=s=>new Date(s+"T00:00:00"),fmt=s=>D(s).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+function health(t){if(t.status=="Done & Delivered")return["Done","Done"];if(t.status=="Blocked")return["Blocked",""];const d=(D(t.due)-today)/864e5;return d<0?["Overdue","Overdue"]:d<=7?["Due soon","Due"]:["On track","Ontrack"]}
+function save(){localStorage.setItem("awiTasks",JSON.stringify(T))}
+fetch("data/planner.json").then(r=>r.json()).then(j=>{J=j;T=JSON.parse(localStorage.getItem("awiTasks")||"null")||j.tasks;init()});
+function init(){Object.values(J.workstreams).forEach(w=>$("fWs").add(new Option(w,w)));[...new Set(T.map(t=>t.owner))].sort().forEach(o=>$("fOwn").add(new Option(o,o)));
+["fWs","fOwn","fQ"].forEach(i=>$(i).oninput=board);$("lQ").oninput=log;render()}
+function render(){dash();board();gantt();log();portal()}
+function bars(el,pairs,color){const m=Math.max(...pairs.map(p=>p[1]),1);$(el).innerHTML=pairs.map(([k,v])=>`<div class="hb"><span>${k}</span><div class="bar"><i style="width:${v/m*100}%;background:${color}"></i></div><b>${v}</b></div>`).join("")}
+function dash(){const open=T.filter(t=>t.status!="Done & Delivered"),h=T.map(health),pc=T.reduce((a,t)=>a+PROG[t.status],0)/T.length,pb=J.portal.reduce((a,p)=>a+p[4],0)/J.portal.length;
+const k=[["Deliverables submitted",J.deliverables.length],["Open tasks",open.length],["Awaiting Agnes",T.filter(t=>t.status=="Awaiting Feedback").length],["Overdue",h.filter(x=>x[0]=="Overdue").length],["Due in 7 days",h.filter(x=>x[0]=="Due soon").length],["Plan completion",Math.round(pc*100)+"%"],["Portal build",Math.round(pb*100)+"%"]];
+$("kpis").innerHTML=k.map(([a,b])=>`<div class="kpi"><b>${b}</b><span>${a}</span></div>`).join("");
+const m={};J.deliverables.forEach(x=>{const k=D(x.date).toLocaleDateString("en-GB",{month:"short",year:"numeric"});m[k]=(m[k]||0)+1});bars("cMonth",Object.entries(m),"#782B70");
+const w={};J.deliverables.forEach(x=>w[x.workstream]=(w[x.workstream]||0)+1);bars("cWs",Object.entries(w).sort((a,b)=>b[1]-a[1]),"#EB068C");
+const s=open.filter(t=>(D(t.due)-today)/864e5<=14).sort((a,b)=>D(a.due)-D(b.due));$("soon").innerHTML=s.length?s.map(t=>{const [l,c]=health(t);return`<div class="hb" style="grid-template-columns:1fr 90px 80px"><span>${t.title}</span><span>${fmt(t.due)}</span><span class="tag ${c}">${l}</span></div>`}).join(""):"Nothing due."}
+function board(){const fw=$("fWs").value,fo=$("fOwn").value,q=$("fQ").value.toLowerCase();$("cols").innerHTML=STAT.map(s=>{const items=T.filter(t=>t.status==s&&(!fw||t.workstream==fw)&&(!fo||t.owner==fo)&&(!q||t.title.toLowerCase().includes(q)));
+return`<div class="col" data-s="${s}"><h3>${s}<span>${items.length}</span></h3>${items.map(t=>{const [l,c]=health(t);return`<div class="card ${t.priority}" draggable="true" data-id="${t.id}"><b>${t.title}</b><small>${t.owner} &middot; due ${fmt(t.due)} &middot; ${t.priority}</small><span class="tag ${c}">${l}</span>${t.notes?`<small>${t.notes}</small>`:""}</div>`}).join("")}</div>`}).join("");
+document.querySelectorAll(".card").forEach(c=>c.ondragstart=e=>e.dataTransfer.setData("id",c.dataset.id));
+document.querySelectorAll(".col").forEach(c=>{c.ondragover=e=>e.preventDefault();c.ondrop=e=>{const t=T.find(x=>x.id==e.dataTransfer.getData("id"));t.status=c.dataset.s;save();render()}})}
+function gantt(){const s=D("2026-11-30"),e=D("2027-02-28"),span=e-s,pos=d=>Math.max(0,Math.min(100,(d-s)/span*100));let head='<div class="grow" style="background:#3D1538;color:#fff"><div><b>Task</b></div><div class="track">';
+for(let d=new Date(s);d<e;d.setDate(d.getDate()+7))head+=`<span style="position:absolute;left:${pos(d)}%;top:6px;font-size:11px">${d.toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</span>`;
+$("gantt").innerHTML=head+"</div></div>"+[...T].sort((a,b)=>D(a.due)-D(b.due)).map(t=>`<div class="grow"><div>${t.title}<br><small style="color:#888">${t.owner} &middot; ${t.status}</small></div><div class="track"><div class="seg ${t.status=="Done & Delivered"?"done":""}" style="left:${pos(D(t.start))}%;width:${Math.max(1,pos(D(t.due))-pos(D(t.start)))}%"></div><div class="today" style="left:${pos(today)}%"></div></div></div>`).join("")}
+function log(){const q=$("lQ").value.toLowerCase();$("logb").innerHTML=[...J.deliverables].reverse().filter(x=>!q||(x.title+x.description).toLowerCase().includes(q)).map(x=>`<tr><td>${fmt(x.date)}</td><td><b>${x.title}</b><br><small>${x.description}</small></td><td>${x.workstream}</td><td>${J.services[x.service_line-1]}</td><td>${x.status}</td></tr>`).join("")}
+function portal(){$("pm").innerHTML=J.portal.map(p=>`<div class="hb" style="grid-template-columns:260px 1fr 45px"><span>${p[0]} ${p[1]}</span><div class="bar"><i style="width:${p[4]*100}%"></i></div><b>${Math.round(p[4]*100)}%</b></div>`).join("")}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));b.classList.add("on");document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));$(b.dataset.v).classList.remove("hidden")});
+$("exp").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({...J,tasks:T},null,1)],{type:"application/json"}));a.download="planner.json";a.click()};
+$("rst").onclick=()=>{localStorage.removeItem("awiTasks");T=J.tasks;render()};
+</script></body></html>
