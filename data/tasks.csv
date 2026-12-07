@@ -2,7 +2,7 @@ id,title,workstream,owner,priority,start,due,status,notes
 T-001,Agnes: confirm exiting members' payouts,"Finance, Reporting & Records",Agnes,High,2026-11-30,2026-12-11,Awaiting Feedback,Needed to finalise 2026 reports and balances.
 T-002,Treasurer: provide year-end data (Treasurer Data Request 2026),"Finance, Reporting & Records",Agnes/Treasurer,High,2026-11-30,2026-12-18,Awaiting Feedback,Forwarded via Agnes; feeds Annual & Financial Report.
 T-003,"Finalise Annual, Financial & Welfare Reports 2026 after review","Finance, Reporting & Records",Moses,High,2026-12-01,2026-12-31,In Progress,Update to 31 Dec 2026 fund figures.
-T-004,Report of Work Done (June-December 2026),"Governance, Policy & Legal",Moses,High,2026-12-07,2026-12-09,Draft Shared,Requested by the Chairlady at the last meeting.
+T-004,Report of Work Done (January - December 2026): review with the Chairlady,"Governance, Policy & Legal",Moses,High,2026-12-07,2026-12-09,In Progress,Download from the repository; walk the Chairlady through it.
 T-005,Website prototype: Chairlady go-ahead (awivest.com/preview-d973dd74),"Website, Branding & Communications",Agnes,High,2026-12-01,2026-12-11,Awaiting Feedback,Latest preview v=1207 shared 7 Dec; approval unlocks the move to live.
 T-006,Move staging.awivest.com to live awivest.com,"Website, Branding & Communications",Moses,High,2026-12-11,2026-12-23,Not Started,"After prototype approval; backup and rollback plan; post-launch link, form and speed checks."
 T-007,Social media banners - December/holiday series,"Website, Branding & Communications",Moses,Medium,2026-12-07,2026-12-18,In Progress,Use AWI brand colours and logo.
@@ -25,9 +25,12 @@ T-023,"Fund Scenario Planner: calibrate with fund value, split, fees",Strategy &
 T-024,CMA investor verification: implement record updates,"Governance, Policy & Legal",Moses,Medium,2026-11-24,2027-01-31,Awaiting Feedback,
 T-025,"Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details","Website, Branding & Communications",Agnes,Medium,2026-11-10,2026-12-18,Awaiting Feedback,
 T-026,"Engagement terms: KES 35,000/month retainer approval","Finance, Reporting & Records",Agnes/Members,High,2026-08-19,2026-12-31,Awaiting Feedback,Formalise engagement.
-T-027,Corporate Calendar 2027 & Budget FY2027: approval,"Finance, Reporting & Records",Agnes/Board,Medium,2026-10-23,2026-12-31,Awaiting Feedback,
+T-027,"2027 templates (Corporate Calendar, Budget FY2027): board approval","Finance, Reporting & Records",Agnes/Board,Medium,2026-10-23,2026-12-31,Awaiting Feedback,
 T-028,Collect corporate phone from William & keep line active,Operations & Administration,Moses,Low,2026-08-28,2026-12-18,In Progress,
 T-029,"AWIVEST Task Planner, Report of Work Done and document repository",Operations & Administration,Moses,Medium,2026-12-07,2026-12-08,Done & Delivered,github.com/moselanto/Awivest-task-planner-
 T-030,KOFISI office: regular checks and coordination,Operations & Administration,Moses,Medium,2026-08-25,2027-02-18,In Progress,Ongoing; licence runs to 18 Feb 2027.
 T-031,"Post-launch SEO/AEO/GEO checks: Search Console, schema validation","Website, Branding & Communications",Moses,Medium,2026-12-23,2027-01-15,Not Started,After the new site goes live.
 T-032,Other tasks assigned by the Chairlady,Operations & Administration,Moses,Medium,2026-12-07,2026-12-31,In Progress,Ad hoc; log each one as it comes in.
+T-033,"Decision on KES 109,741.80 paid personally by the Chairlady (reimburse or credit)","Finance, Reporting & Records",Agnes/Treasurer,High,2026-11-28,2026-12-18,Awaiting Feedback,Raised in the 28 Nov Expenditure Report.
+T-034,Expense Register 2026: record remaining 2026 expenses and issue year-end Expenditure Report,"Finance, Reporting & Records",Moses,High,2026-11-28,2027-01-10,In Progress,Needs any Jan-Jul 2026 expenses not yet shared.
+T-035,Start the 2027 Expense Register and budget tracking from the 2027 templates,"Finance, Reporting & Records",Moses,Medium,2027-01-04,2027-01-31,Not Started,After the Budget FY2027 is approved.

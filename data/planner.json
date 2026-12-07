@@ -43,26 +43,6 @@
   {
    "id": "D-005",
    "date": "2026-06-20",
-   "title": "PandaDoc Workflow Guide",
-   "workstream": "Investor Portal & Digital Systems",
-   "service_line": 6,
-   "description": "Step-by-step guide for uploading documents to PandaDoc, adding signature/date/text fields and sending for e-signature.",
-   "status": "Delivered",
-   "ref": "deliverables/2026-06-20 PandaDoc Workflow Guide; deliverables/2026-06-20 Proposal for the AWIVEST Investor Portal"
-  },
-  {
-   "id": "D-006",
-   "date": "2026-06-20",
-   "title": "Proposal for the AWIVEST Investor Portal",
-   "workstream": "Investor Portal & Digital Systems",
-   "service_line": 6,
-   "description": "Proposal for a secure, members-only portal on the AWIVEST website to streamline investor onboarding, KYC and document signing.",
-   "status": "Delivered",
-   "ref": "deliverables/2026-06-20 PandaDoc Workflow Guide; deliverables/2026-06-20 Proposal for the AWIVEST Investor Portal"
-  },
-  {
-   "id": "D-007",
-   "date": "2026-06-20",
    "title": "AWI Investment Contributions 2018 to date (workbook)",
    "workstream": "Finance, Reporting & Records",
    "service_line": 4,
@@ -71,7 +51,7 @@
    "ref": "deliverables/2026-06-20 PandaDoc Workflow Guide; deliverables/2026-06-20 Proposal for the AWIVEST Investor Portal"
   },
   {
-   "id": "D-008",
+   "id": "D-006",
    "date": "2026-06-20",
    "title": "Other tasks assigned by the Chairlady (ongoing)",
    "workstream": "Operations & Administration",
@@ -79,6 +59,26 @@
    "description": "Errands, follow-ups and ad hoc tasks assigned by the Chairlady throughout the year.",
    "status": "Ongoing",
    "ref": ""
+  },
+  {
+   "id": "D-007",
+   "date": "2026-06-20",
+   "title": "PandaDoc Workflow Guide",
+   "workstream": "Investor Portal & Digital Systems",
+   "service_line": 6,
+   "description": "Step-by-step guide for uploading documents to PandaDoc, adding signature/date/text fields and sending for e-signature.",
+   "status": "Delivered",
+   "ref": "deliverables/2026-06-20 PandaDoc Workflow Guide; deliverables/2026-06-20 Proposal for the AWIVEST Investor Portal"
+  },
+  {
+   "id": "D-008",
+   "date": "2026-06-20",
+   "title": "Proposal for the AWIVEST Investor Portal",
+   "workstream": "Investor Portal & Digital Systems",
+   "service_line": 6,
+   "description": "Proposal for a secure, members-only portal on the AWIVEST website to streamline investor onboarding, KYC and document signing.",
+   "status": "Delivered",
+   "ref": "deliverables/2026-06-20 PandaDoc Workflow Guide; deliverables/2026-06-20 Proposal for the AWIVEST Investor Portal"
   },
   {
    "id": "D-009",
@@ -93,20 +93,20 @@
   {
    "id": "D-010",
    "date": "2026-06-25",
-   "title": "Website content amendments (Shareholders wording, generic ribbon, alignment)",
-   "workstream": "Website, Branding & Communications",
-   "service_line": 1,
-   "description": "Applied Chairlady's edits: 'AWI Shareholders' wording, removed LLP references ('formalisation process'), replaced a non-member photo with a generic ribbon, fixed alignment.",
+   "title": "GoDaddy Advanced Email Security warning - explanation",
+   "workstream": "Operations & Administration",
+   "service_line": 8,
+   "description": "Reviewed the GoDaddy SMTP Discovery warning and advised that it was a routine notice, not an outage or breach.",
    "status": "Delivered",
    "ref": ""
   },
   {
    "id": "D-011",
    "date": "2026-06-25",
-   "title": "GoDaddy Advanced Email Security warning - explanation",
-   "workstream": "Operations & Administration",
-   "service_line": 8,
-   "description": "Reviewed the GoDaddy SMTP Discovery warning and advised that it was a routine notice, not an outage or breach.",
+   "title": "Website content amendments (Shareholders wording, generic ribbon, alignment)",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "Applied Chairlady's edits: 'AWI Shareholders' wording, removed LLP references ('formalisation process'), replaced a non-member photo with a generic ribbon, fixed alignment.",
    "status": "Delivered",
    "ref": ""
   },
@@ -133,16 +133,6 @@
   {
    "id": "D-014",
    "date": "2026-06-29",
-   "title": "GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026",
-   "workstream": "Finance, Reporting & Records",
-   "service_line": 4,
-   "description": "Management report analysing every GoDaddy hosting and domain receipt from 2008 to date.",
-   "status": "Delivered",
-   "ref": "deliverables/2026-06-29 AWI- GoDaddy Spend by Year (2018-2026); deliverables/2026-06-29 GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026"
-  },
-  {
-   "id": "D-015",
-   "date": "2026-06-29",
    "title": "AWI - GoDaddy Spend by Year (2018-2026)",
    "workstream": "Finance, Reporting & Records",
    "service_line": 4,
@@ -151,13 +141,23 @@
    "ref": "deliverables/2026-06-29 AWI- GoDaddy Spend by Year (2018-2026); deliverables/2026-06-29 GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026"
   },
   {
-   "id": "D-016",
+   "id": "D-015",
    "date": "2026-06-29",
    "title": "AWIVEST Retainer Proposal and Work Package",
    "workstream": "Finance, Reporting & Records",
    "service_line": 4,
    "description": "Proposed monthly retainer with a defined work package for digital, administrative and advisory support.",
    "status": "Delivered - awaiting approval",
+   "ref": "deliverables/2026-06-29 AWI- GoDaddy Spend by Year (2018-2026); deliverables/2026-06-29 GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026"
+  },
+  {
+   "id": "D-016",
+   "date": "2026-06-29",
+   "title": "GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026",
+   "workstream": "Finance, Reporting & Records",
+   "service_line": 4,
+   "description": "Management report analysing every GoDaddy hosting and domain receipt from 2008 to date.",
+   "status": "Delivered",
    "ref": "deliverables/2026-06-29 AWI- GoDaddy Spend by Year (2018-2026); deliverables/2026-06-29 GoDaddy Hosting & Domain Records - Full Analysis 2008 to 2026"
   },
   {
@@ -173,10 +173,10 @@
   {
    "id": "D-018",
    "date": "2026-07-03",
-   "title": "Digitising AWIVEST - A Complete System, with a Members' Portal",
-   "workstream": "Investor Portal & Digital Systems",
-   "service_line": 6,
-   "description": "Full proposal for one complete digital system for AWIVEST built around a members' portal.",
+   "title": "AWIVEST Investor Documentation Framework - Overview and Roadmap",
+   "workstream": "Governance, Policy & Legal",
+   "service_line": 5,
+   "description": "End-to-end investor documentation framework (114-document Investor Lifecycle Suite, Investor Journey Flowchart, Documentation Status Tracker); walkthrough held.",
    "status": "Delivered",
    "ref": "deliverables/2026-07-03 AWIVEST Investor Documentation Framework - Overview and Roadmap; deliverables/2026-07-03 AWIVEST System - Cost & Investment (for our discussion); deliverables/2026-07-03 Digitising AWIVEST - A Complete System, with a Members' Portal"
   },
@@ -193,10 +193,10 @@
   {
    "id": "D-020",
    "date": "2026-07-03",
-   "title": "AWIVEST Investor Documentation Framework - Overview and Roadmap",
-   "workstream": "Governance, Policy & Legal",
-   "service_line": 5,
-   "description": "End-to-end investor documentation framework (114-document Investor Lifecycle Suite, Investor Journey Flowchart, Documentation Status Tracker); walkthrough held.",
+   "title": "Digitising AWIVEST - A Complete System, with a Members' Portal",
+   "workstream": "Investor Portal & Digital Systems",
+   "service_line": 6,
+   "description": "Full proposal for one complete digital system for AWIVEST built around a members' portal.",
    "status": "Delivered",
    "ref": "deliverables/2026-07-03 AWIVEST Investor Documentation Framework - Overview and Roadmap; deliverables/2026-07-03 AWIVEST System - Cost & Investment (for our discussion); deliverables/2026-07-03 Digitising AWIVEST - A Complete System, with a Members' Portal"
   },
@@ -293,6 +293,16 @@
   {
    "id": "D-030",
    "date": "2026-07-22",
+   "title": "AWIVEST Corporate Structure Presentation for NSE Meeting",
+   "workstream": "Strategy & Investment Advisory",
+   "service_line": 5,
+   "description": "Institutional-grade PowerPoint for the NSE meeting: AWI Partners - AWI Holding Company - AWI Entrepreneurs Fund, AWI Capital, AWI Foundation.",
+   "status": "Delivered",
+   "ref": "deliverables/2026-07-22 AWIVEST - Safaricom Corporate Line Registration Requirements; deliverables/2026-07-22 AWIVEST Corporate Structure Presentation for NSE Meeting - Ready for R; deliverables/2026-07-22 AWIVEST Safaricom Registration Documents & Status Update"
+  },
+  {
+   "id": "D-031",
+   "date": "2026-07-22",
    "title": "AWIVEST Safaricom Registration Documents & Status Update",
    "workstream": "Operations & Administration",
    "service_line": 8,
@@ -301,22 +311,12 @@
    "ref": "deliverables/2026-07-22 AWIVEST - Safaricom Corporate Line Registration Requirements; deliverables/2026-07-22 AWIVEST Corporate Structure Presentation for NSE Meeting - Ready for R; deliverables/2026-07-22 AWIVEST Safaricom Registration Documents & Status Update"
   },
   {
-   "id": "D-031",
+   "id": "D-032",
    "date": "2026-07-22",
-   "title": "Letter of Introduction / Request for Safaricom registration",
+   "title": "Letter of Introduction for Safaricom corporate registration",
    "workstream": "Operations & Administration",
    "service_line": 5,
    "description": "Drafted the company letter of introduction for the corporate line application; Word version shared for CMA sandbox additions.",
-   "status": "Delivered",
-   "ref": "deliverables/2026-07-22 AWIVEST - Safaricom Corporate Line Registration Requirements; deliverables/2026-07-22 AWIVEST Corporate Structure Presentation for NSE Meeting - Ready for R; deliverables/2026-07-22 AWIVEST Safaricom Registration Documents & Status Update"
-  },
-  {
-   "id": "D-032",
-   "date": "2026-07-22",
-   "title": "AWIVEST Corporate Structure Presentation for NSE Meeting",
-   "workstream": "Strategy & Investment Advisory",
-   "service_line": 5,
-   "description": "Institutional-grade PowerPoint for the NSE meeting: AWI Partners - AWI Holding Company - AWI Entrepreneurs Fund, AWI Capital, AWI Foundation.",
    "status": "Delivered",
    "ref": "deliverables/2026-07-22 AWIVEST - Safaricom Corporate Line Registration Requirements; deliverables/2026-07-22 AWIVEST Corporate Structure Presentation for NSE Meeting - Ready for R; deliverables/2026-07-22 AWIVEST Safaricom Registration Documents & Status Update"
   },
@@ -373,20 +373,20 @@
   {
    "id": "D-038",
    "date": "2026-08-02",
-   "title": "Safaricom corporate lines registered and active",
+   "title": "AWIVEST Email Account Setup Guide",
    "workstream": "Operations & Administration",
    "service_line": 8,
-   "description": "Registration completed: three AWIVEST corporate postpaid lines registered, collected, configured and active.",
+   "description": "Four awivest.com email accounts created (Agnes, Rachel, Everlyn, Moses) with a webmail, Gmail and Outlook setup guide.",
    "status": "Completed",
    "ref": "deliverables/2026-08-02 AWIVEST Email Account Setup Guide"
   },
   {
    "id": "D-039",
    "date": "2026-08-02",
-   "title": "AWIVEST Email Account Setup Guide",
+   "title": "Safaricom corporate lines registered and active",
    "workstream": "Operations & Administration",
    "service_line": 8,
-   "description": "Four awivest.com email accounts created (Agnes, Rachel, Everlyn, Moses) with a webmail, Gmail and Outlook setup guide.",
+   "description": "Registration completed: three AWIVEST corporate postpaid lines registered, collected, configured and active.",
    "status": "Completed",
    "ref": "deliverables/2026-08-02 AWIVEST Email Account Setup Guide"
   },
@@ -403,20 +403,20 @@
   {
    "id": "D-041",
    "date": "2026-08-04",
-   "title": "AWI Members' Contributions & Earnings Template; Office Space",
+   "title": "AWI Member Statements as at 31 December 2025",
    "workstream": "Finance, Reporting & Records",
-   "service_line": 7,
-   "description": "Google Sheets tracker for every member's contributions, earnings and balances with an automatic exit pay-out facility; office-space search update.",
+   "service_line": 4,
+   "description": "Individual member statements prepared from the audited December 2025 position.",
    "status": "Delivered",
    "ref": ""
   },
   {
    "id": "D-042",
    "date": "2026-08-04",
-   "title": "AWI Member Statements as at 31 December 2025",
+   "title": "AWI Members' Contributions & Earnings Tracker (with exit pay-out facility)",
    "workstream": "Finance, Reporting & Records",
-   "service_line": 4,
-   "description": "Individual member statements prepared from the audited December 2025 position.",
+   "service_line": 7,
+   "description": "Google Sheets tracker for every member's contributions, earnings and balances with an automatic exit pay-out facility; office-space search update.",
    "status": "Delivered",
    "ref": ""
   },
@@ -523,20 +523,20 @@
   {
    "id": "D-053",
    "date": "2026-09-06",
-   "title": "Investor Portal System Documentation, User Guide and Board Walkthrough",
-   "workstream": "Investor Portal & Digital Systems",
-   "service_line": 6,
-   "description": "Full system documentation and user guide (Word) plus an interactive board walkthrough (HTML).",
+   "title": "Final Compiled Member Statement 2018 - July 2026 (excluding exits)",
+   "workstream": "Finance, Reporting & Records",
+   "service_line": 4,
+   "description": "Compiled statement of all member balances from 2018 to July 2026.",
    "status": "Delivered",
    "ref": ""
   },
   {
    "id": "D-054",
    "date": "2026-09-06",
-   "title": "Final Compiled Member Statement 2018 - July 2026 (excluding exits)",
-   "workstream": "Finance, Reporting & Records",
-   "service_line": 4,
-   "description": "Compiled statement of all member balances from 2018 to July 2026.",
+   "title": "Investor Portal System Documentation, User Guide and Board Walkthrough",
+   "workstream": "Investor Portal & Digital Systems",
+   "service_line": 6,
+   "description": "Full system documentation and user guide (Word) plus an interactive board walkthrough (HTML).",
    "status": "Delivered",
    "ref": ""
   },
@@ -563,21 +563,21 @@
   {
    "id": "D-057",
    "date": "2026-09-14",
-   "title": "Update: Member Data Reconciliation Progress",
-   "workstream": "Finance, Reporting & Records",
-   "service_line": 4,
-   "description": "Member balances now fully match the audited December 2025 and July 2026 statements.",
-   "status": "Delivered",
-   "ref": "deliverables/2026-09-14 UPDATES ON OUR NEW PORTAL; deliverables/2026-09-14 Update Member Data Reconciliation Progress"
-  },
-  {
-   "id": "D-058",
-   "date": "2026-09-14",
    "title": "Portal update - document signing moved in-house",
    "workstream": "Investor Portal & Digital Systems",
    "service_line": 7,
    "description": "In-house e-signature replaced the paid PandaDoc subscription, removing a recurring cost.",
    "status": "Completed",
+   "ref": "deliverables/2026-09-14 UPDATES ON OUR NEW PORTAL; deliverables/2026-09-14 Update Member Data Reconciliation Progress"
+  },
+  {
+   "id": "D-058",
+   "date": "2026-09-14",
+   "title": "Update: Member Data Reconciliation Progress",
+   "workstream": "Finance, Reporting & Records",
+   "service_line": 4,
+   "description": "Member balances now fully match the audited December 2025 and July 2026 statements.",
+   "status": "Delivered",
    "ref": "deliverables/2026-09-14 UPDATES ON OUR NEW PORTAL; deliverables/2026-09-14 Update Member Data Reconciliation Progress"
   },
   {
@@ -633,15 +633,25 @@
   {
    "id": "D-064",
    "date": "2026-10-23",
-   "title": "Corporate Calendar 2027, Budget Plan FY2027 and Annual Report 2026 (Draft)",
+   "title": "2027 planning templates: Corporate Calendar 2027, Budget Plan FY2027 and Budget FY2027 workbook",
    "workstream": "Finance, Reporting & Records",
-   "service_line": 4,
-   "description": "2027 meeting calendar, FY2027 budget and a draft Annual Report 2026 for the AGM.",
-   "status": "Delivered - awaiting feedback",
+   "service_line": 5,
+   "description": "Templates for 2027 in AWIVEST branding: Corporate Calendar 2027 (Word, with an importable calendar file of all meeting dates), Budget Plan FY2027 (Word) and Budget FY2027 workbook (Excel), ready for the board and AGM to adopt.",
+   "status": "Delivered - awaiting approval",
    "ref": "deliverables/2026-10-23 AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report"
   },
   {
    "id": "D-065",
+   "date": "2026-10-23",
+   "title": "Annual Report 2026 (draft) for the AGM",
+   "workstream": "Finance, Reporting & Records",
+   "service_line": 4,
+   "description": "Draft Annual Report 2026 prepared for the AGM; fund figures to be updated to 31 December 2026.",
+   "status": "Delivered - awaiting feedback",
+   "ref": "deliverables/2026-10-23 AWIVEST Corporate Calendar 2027, Budget Plan FY2027 and Annual Report"
+  },
+  {
+   "id": "D-066",
    "date": "2026-10-27",
    "title": "AWIVEST Investment Calculator and Fund Scenario Planner - live online",
    "workstream": "Website, Branding & Communications",
@@ -651,7 +661,7 @@
    "ref": ""
   },
   {
-   "id": "D-066",
+   "id": "D-067",
    "date": "2026-11-03",
    "title": "AWI Special Funds Investment Decision Workbook",
    "workstream": "Strategy & Investment Advisory",
@@ -661,7 +671,7 @@
    "ref": "deliverables/2026-11-03 AWI Special Funds Investment Decision Workbook"
   },
   {
-   "id": "D-067",
+   "id": "D-068",
    "date": "2026-11-10",
    "title": "KOFISI rent payment reminder",
    "workstream": "Operations & Administration",
@@ -671,7 +681,7 @@
    "ref": "deliverables/2026-11-10 Updated Welcome to AWI 2026 Pack for Your Review"
   },
   {
-   "id": "D-068",
+   "id": "D-069",
    "date": "2026-11-10",
    "title": "Updated Welcome to AWI 2026 Pack",
    "workstream": "Website, Branding & Communications",
@@ -681,17 +691,17 @@
    "ref": "deliverables/2026-11-10 Updated Welcome to AWI 2026 Pack for Your Review"
   },
   {
-   "id": "D-069",
+   "id": "D-070",
    "date": "2026-11-17",
-   "title": "AWIVEST Expense Register 2026 and KOFISI Renewal Follow-up",
+   "title": "AWIVEST Expense Register 2026 (first issue) and KOFISI renewal follow-up",
    "workstream": "Finance, Reporting & Records",
    "service_line": 4,
-   "description": "Excel register (Dashboard, Register, Summary, KOFISI sheet), about KES 249,325 recorded; KOFISI addendum to 18 Feb 2027 and invoice INV-30260 follow-up.",
+   "description": "Excel register in AWIVEST branding (Dashboard, Expense Register, Summary and KOFISI Office sheets), about KES 249,325 recorded at issue; KOFISI addendum to 18 Feb 2027 and rent invoice INV-30260 followed up; USD 385 deposit record requested.",
    "status": "Delivered - awaiting feedback",
    "ref": "deliverables/2026-11-17 AWIVEST Expense Register 2026 and KOFISI Renewal Follow-up"
   },
   {
-   "id": "D-070",
+   "id": "D-071",
    "date": "2026-11-24",
    "title": "Response to CMA's proposed investor verification rules",
    "workstream": "Governance, Policy & Legal",
@@ -701,23 +711,13 @@
    "ref": "deliverables/2026-11-24 AWIVEST response to CMA's proposed investor verification rules - docum"
   },
   {
-   "id": "D-071",
-   "date": "2026-11-28",
-   "title": "Minutes of our call, 27 November 2026",
-   "workstream": "Governance, Policy & Legal",
-   "service_line": 5,
-   "description": "Minutes of the call with agreed actions and deadlines.",
-   "status": "Delivered",
-   "ref": "deliverables/2026-11-28 AWIVEST Expense Register 2026 and Expenditure Report (to 28 Nov 2026); deliverables/2026-11-28 AWIVEST investment strategy paper for your review; deliverables/2026-11-28 Minutes of our call, Friday 27 November 2026"
-  },
-  {
    "id": "D-072",
    "date": "2026-11-28",
-   "title": "Expense Register 2026 and Expenditure Report (to 28 Nov 2026)",
+   "title": "AWIVEST Expense Register 2026 (updated) and Expenditure Report FY2026 (to 28 Nov 2026)",
    "workstream": "Finance, Reporting & Records",
    "service_line": 4,
-   "description": "Updated expense register and expenditure report to 28 November 2026.",
-   "status": "Delivered",
+   "description": "Register updated and formal Expenditure Report (PDF) issued: 9 payments totalling KES 395,124.45 incl. bank and M-PESA charges; premises (KOFISI rent, deposits, P.O. Box) 72.2% of spend; nothing owed to suppliers; every payment receipted; KES 109,741.80 paid personally by the Chairlady flagged for a reimbursement/credit decision with the Treasurer.",
+   "status": "Delivered - awaiting feedback",
    "ref": "deliverables/2026-11-28 AWIVEST Expense Register 2026 and Expenditure Report (to 28 Nov 2026); deliverables/2026-11-28 AWIVEST investment strategy paper for your review; deliverables/2026-11-28 Minutes of our call, Friday 27 November 2026"
   },
   {
@@ -732,6 +732,16 @@
   },
   {
    "id": "D-074",
+   "date": "2026-11-28",
+   "title": "Minutes of the call with the Chairlady, 27 November 2026",
+   "workstream": "Governance, Policy & Legal",
+   "service_line": 5,
+   "description": "Minutes of the call with agreed actions and deadlines.",
+   "status": "Delivered",
+   "ref": "deliverables/2026-11-28 AWIVEST Expense Register 2026 and Expenditure Report (to 28 Nov 2026); deliverables/2026-11-28 AWIVEST investment strategy paper for your review; deliverables/2026-11-28 Minutes of our call, Friday 27 November 2026"
+  },
+  {
+   "id": "D-075",
    "date": "2026-11-30",
    "title": "AWIVEST 2026 Draft Reports and Treasurer Data Request",
    "workstream": "Finance, Reporting & Records",
@@ -739,362 +749,99 @@
    "description": "Annual Report, Financial Report and Welfare Report 2026, reconciled to the 30 July 2026 audited position, plus a Treasurer Data Request.",
    "status": "Delivered - awaiting feedback",
    "ref": "deliverables/2026-11-30 AWIVEST 2026 draft reports and Treasurer data request"
+  },
+  {
+   "id": "D-076",
+   "date": "2026-11-30",
+   "title": "Members Portal ready for go-live - pending Chairlady approval",
+   "workstream": "Investor Portal & Digital Systems",
+   "service_line": 6,
+   "description": "Portal complete and tested at membersportal-lac.vercel.app; go-live awaits the Chairlady's real-account test, T&Cs and NDA.",
+   "status": "Ready - pending approval",
+   "ref": "deliverables/2026-11-30 AWIVEST 2026 draft reports and Treasurer data request"
+  },
+  {
+   "id": "D-077",
+   "date": "2026-12-01",
+   "title": "AWIVEST Website Prototype (redesign)",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "Improved website prototype for phone and desktop review; changes applied (new heading, Alternative Assets, line removed).",
+   "status": "Delivered - awaiting feedback",
+   "ref": "deliverables/2026-12-01 AWIVEST website prototype for your review"
+  },
+  {
+   "id": "D-078",
+   "date": "2026-12-01",
+   "title": "awivest.com rebuild started (github.com/moselanto/awivest.com)",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "Lightweight parent and child theme, AWIVEST Core security/performance plugin, hardened Investor Portal and Calculator plugins, full documentation and security audit.",
+   "status": "Completed",
+   "ref": ""
+  },
+  {
+   "id": "D-079",
+   "date": "2026-12-02",
+   "title": "Website speed and security optimisation (staging)",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "Critical CSS, WebP images, lazy loading, asset trimming; mobile load ~7s to ~4s, page weight 2.8 MB to 2.0 MB, Contact layout shift eliminated; hardened HTTPS/security headers behind Sucuri.",
+   "status": "Completed",
+   "ref": ""
+  },
+  {
+   "id": "D-080",
+   "date": "2026-12-03",
+   "title": "Prototype replicated on staging (staging.awivest.com)",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "Prototype ported into a WordPress child theme: Home, About, Investments, Events, Gallery, Contact and Investor Portal; verified on staging and ready to move to the live domain on approval.",
+   "status": "Ready - pending approval",
+   "ref": ""
+  },
+  {
+   "id": "D-081",
+   "date": "2026-12-06",
+   "title": "SEO, AEO, GEO and schema on the live site (awivest.com)",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "Search engine optimisation, answer-engine and generative-engine optimisation (including llms.txt) and schema structured data for the organisation, pages and events.",
+   "status": "Completed",
+   "ref": ""
+  },
+  {
+   "id": "D-082",
+   "date": "2026-12-06",
+   "title": "Website redesign release r5, SEO and go-live checklist",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "Staging release with redesigned pages and legacy Conferences/Wealth Summit pages pixel-identical to live; icon fonts cut from 1,045 KB to 6 KB; go-live checklist. Repo: github.com/moselanto/awivest.com",
+   "status": "Ready - pending approval",
+   "ref": ""
+  },
+  {
+   "id": "D-083",
+   "date": "2026-12-07",
+   "title": "Social media banners and post designs (ongoing)",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 3,
+   "description": "Design of social media banners and posts for AWIVEST pages.",
+   "status": "Ongoing",
+   "ref": ""
+  },
+  {
+   "id": "D-084",
+   "date": "2026-12-07",
+   "title": "Website prototype preview updated (v1207) and KOFISI end-of-year party RSVP",
+   "workstream": "Website, Branding & Communications",
+   "service_line": 1,
+   "description": "All requested changes applied to the prototype preview (awivest.com/preview-d973dd74/?v=1207) and shared with the Chairlady; RSVP coordinated with KOFISI for 11 December.",
+   "status": "Completed",
+   "ref": ""
   }
  ],
- "tasks": [
-  {
-   "id": "T-001",
-   "title": "Agnes: confirm exiting members' payouts",
-   "workstream": "Finance, Reporting & Records",
-   "owner": "Agnes",
-   "priority": "High",
-   "start": "2026-11-30",
-   "due": "2026-12-11",
-   "status": "Awaiting Feedback",
-   "notes": "Needed to finalise 2026 reports and balances."
-  },
-  {
-   "id": "T-002",
-   "title": "Treasurer: provide year-end data (Treasurer Data Request 2026)",
-   "workstream": "Finance, Reporting & Records",
-   "owner": "Agnes/Treasurer",
-   "priority": "High",
-   "start": "2026-11-30",
-   "due": "2026-12-18",
-   "status": "Awaiting Feedback",
-   "notes": "Forwarded via Agnes; feeds Annual & Financial Report."
-  },
-  {
-   "id": "T-003",
-   "title": "Finalise Annual, Financial & Welfare Reports 2026 after review",
-   "workstream": "Finance, Reporting & Records",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2026-12-01",
-   "due": "2026-12-31",
-   "status": "In Progress",
-   "notes": "Update to 31 Dec 2026 fund figures."
-  },
-  {
-   "id": "T-004",
-   "title": "Report of Work Done (June-December 2026)",
-   "workstream": "Governance, Policy & Legal",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2026-12-07",
-   "due": "2026-12-09",
-   "status": "Draft Shared",
-   "notes": "Requested by the Chairlady at the last meeting."
-  },
-  {
-   "id": "T-005",
-   "title": "Website prototype: Chairlady go-ahead (awivest.com/preview-d973dd74)",
-   "workstream": "Website, Branding & Communications",
-   "owner": "Agnes",
-   "priority": "High",
-   "start": "2026-12-01",
-   "due": "2026-12-11",
-   "status": "Awaiting Feedback",
-   "notes": "Latest preview v=1207 shared 7 Dec; approval unlocks the move to live."
-  },
-  {
-   "id": "T-006",
-   "title": "Move staging.awivest.com to live awivest.com",
-   "workstream": "Website, Branding & Communications",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2026-12-11",
-   "due": "2026-12-23",
-   "status": "Not Started",
-   "notes": "After prototype approval; backup and rollback plan; post-launch link, form and speed checks."
-  },
-  {
-   "id": "T-007",
-   "title": "Social media banners - December/holiday series",
-   "workstream": "Website, Branding & Communications",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-12-07",
-   "due": "2026-12-18",
-   "status": "In Progress",
-   "notes": "Use AWI brand colours and logo."
-  },
-  {
-   "id": "T-008",
-   "title": "Meeting with Mercy's photography team on social media",
-   "workstream": "Website, Branding & Communications",
-   "owner": "Agnes/Moses",
-   "priority": "Medium",
-   "start": "2026-12-08",
-   "due": "2026-12-11",
-   "status": "Not Started",
-   "notes": "Agreed for week of 7 Dec."
-  },
-  {
-   "id": "T-009",
-   "title": "KOFISI end-of-year party RSVP (11 Dec)",
-   "workstream": "Operations & Administration",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-12-07",
-   "due": "2026-12-08",
-   "status": "In Progress",
-   "notes": "Agnes and Hosea Ojwang confirmed; one more place open."
-  },
-  {
-   "id": "T-010",
-   "title": "KOFISI renewal: sign addendum (to 18 Feb 2027) and settle INV-30260",
-   "workstream": "Operations & Administration",
-   "owner": "Agnes",
-   "priority": "High",
-   "start": "2026-11-17",
-   "due": "2026-12-11",
-   "status": "Awaiting Feedback",
-   "notes": "Confirm payment status and file receipt."
-  },
-  {
-   "id": "T-011",
-   "title": "KOFISI: submit approved members' list and logo files for screens",
-   "workstream": "Operations & Administration",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-08-28",
-   "due": "2026-12-18",
-   "status": "Not Started",
-   "notes": "From the onboarding report."
-  },
-  {
-   "id": "T-012",
-   "title": "M-PESA Paybill: directors complete outstanding documents",
-   "workstream": "Operations & Administration",
-   "owner": "Agnes/Directors",
-   "priority": "High",
-   "start": "2026-08-03",
-   "due": "2026-12-31",
-   "status": "Blocked",
-   "notes": "Pending: signed authorisation, director IDs/KRA PINs, BOF1 and bank letter from directors."
-  },
-  {
-   "id": "T-013",
-   "title": "Investor portal: Agnes real-account test",
-   "workstream": "Investor Portal & Digital Systems",
-   "owner": "Agnes",
-   "priority": "High",
-   "start": "2026-09-12",
-   "due": "2026-12-18",
-   "status": "Awaiting Feedback",
-   "notes": "Required before cutover."
-  },
-  {
-   "id": "T-014",
-   "title": "Investor portal: post-launch modules (M-PESA payments, notifications)",
-   "workstream": "Investor Portal & Digital Systems",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2027-01-04",
-   "due": "2027-03-31",
-   "status": "Not Started",
-   "notes": "Core portal complete; M-PESA (Daraja) planned after Paybill approval."
-  },
-  {
-   "id": "T-015",
-   "title": "Investor portal go-live / cutover",
-   "workstream": "Investor Portal & Digital Systems",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2027-01-04",
-   "due": "2027-01-31",
-   "status": "Not Started",
-   "notes": "Portal ready; needs Agnes test, T&Cs and NDA."
-  },
-  {
-   "id": "T-016",
-   "title": "Draft AWI Membership Agreement",
-   "workstream": "Governance, Policy & Legal",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2026-12-14",
-   "due": "2027-01-15",
-   "status": "Not Started",
-   "notes": "Needed for portal sign-up."
-  },
-  {
-   "id": "T-017",
-   "title": "Draft AWI Terms & Conditions",
-   "workstream": "Governance, Policy & Legal",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2026-12-14",
-   "due": "2027-01-15",
-   "status": "Not Started",
-   "notes": "Needed for portal sign-up."
-  },
-  {
-   "id": "T-018",
-   "title": "Draft AWI Confidentiality Agreement (NDA)",
-   "workstream": "Governance, Policy & Legal",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-12-14",
-   "due": "2027-01-15",
-   "status": "Not Started",
-   "notes": "Needed for portal sign-up."
-  },
-  {
-   "id": "T-019",
-   "title": "Finalise policies and governance stack to approved versions",
-   "workstream": "Governance, Policy & Legal",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2026-08-29",
-   "due": "2027-02-28",
-   "status": "In Progress",
-   "notes": "Board adoption via resolution template."
-  },
-  {
-   "id": "T-020",
-   "title": "Reconcile member contributions 2018-2026",
-   "workstream": "Finance, Reporting & Records",
-   "owner": "Moses",
-   "priority": "High",
-   "start": "2026-12-14",
-   "due": "2027-01-31",
-   "status": "Not Started",
-   "notes": "Full history summary."
-  },
-  {
-   "id": "T-021",
-   "title": "Investment strategy paper: board decision on four options",
-   "workstream": "Strategy & Investment Advisory",
-   "owner": "Agnes/Board",
-   "priority": "High",
-   "start": "2026-11-28",
-   "due": "2027-01-15",
-   "status": "Awaiting Feedback",
-   "notes": "Action 7 of 27 Nov call."
-  },
-  {
-   "id": "T-022",
-   "title": "Special Funds Workbook: feedback and shortlist",
-   "workstream": "Strategy & Investment Advisory",
-   "owner": "Agnes",
-   "priority": "Medium",
-   "start": "2026-11-03",
-   "due": "2026-12-31",
-   "status": "Awaiting Feedback",
-   "notes": ""
-  },
-  {
-   "id": "T-023",
-   "title": "Fund Scenario Planner: calibrate with fund value, split, fees",
-   "workstream": "Strategy & Investment Advisory",
-   "owner": "Agnes/Moses",
-   "priority": "Medium",
-   "start": "2026-10-27",
-   "due": "2026-12-31",
-   "status": "Awaiting Feedback",
-   "notes": "Needs current fund value and assumptions."
-  },
-  {
-   "id": "T-024",
-   "title": "CMA investor verification: implement record updates",
-   "workstream": "Governance, Policy & Legal",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-11-24",
-   "due": "2027-01-31",
-   "status": "Awaiting Feedback",
-   "notes": ""
-  },
-  {
-   "id": "T-025",
-   "title": "Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details",
-   "workstream": "Website, Branding & Communications",
-   "owner": "Agnes",
-   "priority": "Medium",
-   "start": "2026-11-10",
-   "due": "2026-12-18",
-   "status": "Awaiting Feedback",
-   "notes": ""
-  },
-  {
-   "id": "T-026",
-   "title": "Engagement terms: KES 35,000/month retainer approval",
-   "workstream": "Finance, Reporting & Records",
-   "owner": "Agnes/Members",
-   "priority": "High",
-   "start": "2026-08-19",
-   "due": "2026-12-31",
-   "status": "Awaiting Feedback",
-   "notes": "Formalise engagement."
-  },
-  {
-   "id": "T-027",
-   "title": "Corporate Calendar 2027 & Budget FY2027: approval",
-   "workstream": "Finance, Reporting & Records",
-   "owner": "Agnes/Board",
-   "priority": "Medium",
-   "start": "2026-10-23",
-   "due": "2026-12-31",
-   "status": "Awaiting Feedback",
-   "notes": ""
-  },
-  {
-   "id": "T-028",
-   "title": "Collect corporate phone from William & keep line active",
-   "workstream": "Operations & Administration",
-   "owner": "Moses",
-   "priority": "Low",
-   "start": "2026-08-28",
-   "due": "2026-12-18",
-   "status": "In Progress",
-   "notes": ""
-  },
-  {
-   "id": "T-029",
-   "title": "AWIVEST Task Planner, Report of Work Done and document repository",
-   "workstream": "Operations & Administration",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-12-07",
-   "due": "2026-12-08",
-   "status": "Done & Delivered",
-   "notes": "github.com/moselanto/Awivest-task-planner-"
-  },
-  {
-   "id": "T-030",
-   "title": "KOFISI office: regular checks and coordination",
-   "workstream": "Operations & Administration",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-08-25",
-   "due": "2027-02-18",
-   "status": "In Progress",
-   "notes": "Ongoing; licence runs to 18 Feb 2027."
-  },
-  {
-   "id": "T-031",
-   "title": "Post-launch SEO/AEO/GEO checks: Search Console, schema validation",
-   "workstream": "Website, Branding & Communications",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-12-23",
-   "due": "2027-01-15",
-   "status": "Not Started",
-   "notes": "After the new site goes live."
-  },
-  {
-   "id": "T-032",
-   "title": "Other tasks assigned by the Chairlady",
-   "workstream": "Operations & Administration",
-   "owner": "Moses",
-   "priority": "Medium",
-   "start": "2026-12-07",
-   "due": "2026-12-31",
-   "status": "In Progress",
-   "notes": "Ad hoc; log each one as it comes in."
-  }
- ],
+ "tasks": [],
  "services": [
   "Website & Social Media Management",
   "Office & Administrative Support",

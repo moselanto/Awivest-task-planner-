@@ -342,7 +342,7 @@ def build_docx():
      ("Operations: ","three Safaricom corporate lines, company email accounts, office secured at KOFISI, Google Drive records structure, M-PESA Paybill application prepared."),
      ("Website: ","redesigned prototype, full rebuild on staging and SEO, AEO, GEO and schema on the live site; ready to go live on the Chairlady's approval."),
      ("Office: ","KOFISI office managed on AWIVEST's behalf, with regular checks and coordination, plus other tasks assigned by the Chairlady."),
-     ("Reporting: ","Annual, Financial and Welfare Reports 2026, Expense Register, Corporate Calendar 2027 and Budget FY2027.")]: bullet(b,a)
+     ("Finance and reporting: ","Annual, Financial and Welfare Reports 2026; Expense Register 2026 and Expenditure Report FY2026 (KES 395,124.45 across 9 fully receipted payments to 28 November); 2027 planning templates (Corporate Calendar 2027, Budget Plan and Budget workbook FY2027).")]: bullet(b,a)
     table(['Workstream','Deliverables','Share'],[[w,cw[w],f"{cw[w]/len(D):.0%}"] for w in W]+[["Total",len(D),"100%"]],[10,3.3,3.3])
     # ---- 2 Background & scope
     doc.add_heading('2. Background, scope and approach',1)
