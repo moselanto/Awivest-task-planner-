@@ -34,7 +34,7 @@ tr:nth-child(even) td{background:#FBF5FA}
 .hidden{display:none}footer{text-align:center;color:#888;font-size:12px;padding:20px}
 .btn{background:var(--pur);color:#fff;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
 </style></head><body>
-<header><img src="assets/awi-logo.png" alt="AWI"><div><h1>AWIVEST Task Planner</h1><p>Work done, forward plan and live status &middot; African Women Investors &middot; Prepared by Moses Njeru Munyi</p></div></header>
+<header><img src="assets/awi-logo.png" alt="AWI"><div><h1>AWIVEST Task Planner</h1><p>Work done January - December 2026, forward plan and live status &middot; African Women Investors &middot; Prepared by Moses Njeru Munyi</p></div></header>
 <nav id="nav"><button data-v="dash" class="on">Dashboard</button><button data-v="board">Board</button><button data-v="time">Timeline</button><button data-v="log">Work Log</button><button data-v="portal">Portal Build</button></nav>
 <main>
 <section id="dash"><div class="kpis" id="kpis"></div><div class="charts"><div class="panel"><h3>Deliverables per month</h3><div id="cMonth"></div></div><div class="panel"><h3>Deliverables by workstream</h3><div id="cWs"></div></div><div class="panel"><h3>Due in the next 14 days</h3><div id="soon"></div></div></div></section>
@@ -42,7 +42,7 @@ tr:nth-child(even) td{background:#FBF5FA}
 <section id="time" class="hidden"><div class="gantt" id="gantt"></div></section>
 <section id="log" class="hidden"><div class="filters"><input id="lQ" placeholder="Search deliverables"></div><table><thead><tr><th>Date</th><th>Deliverable</th><th>Workstream</th><th>Service line</th><th>Status</th></tr></thead><tbody id="logb"></tbody></table></section>
 <section id="portal" class="hidden"><div class="panel"><h3>Investor portal modules</h3><div id="pm"></div></div></section>
-</main><footer>AWIVEST &middot; Data source: data/planner.json &middot; Excel version: docs/AWIVEST Task Planner.xlsx</footer>
+</main><footer>AWIVEST &middot; Data source: data/planner.json &middot; Excel version: docs/AWIVEST Task Planner 2026.xlsx</footer>
 <script>
 const STAT=["Not Started","In Progress","Draft Shared","Awaiting Feedback","Blocked","Done & Delivered"],PROG={"Not Started":0,"In Progress":.5,"Draft Shared":.65,"Awaiting Feedback":.8,"Blocked":.25,"Done & Delivered":1};
 let J,T;const $=id=>document.getElementById(id),today=new Date();today.setHours(0,0,0,0);

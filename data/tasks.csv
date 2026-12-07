@@ -1,5 +1,5 @@
 id,title,workstream,owner,priority,start,due,status,notes
-T-001,"Agnes: confirm exiting members' payouts (Lydia Kasera, Nelly Opiyo)","Finance, Reporting & Records",Agnes,High,2026-11-30,2026-12-11,Awaiting Feedback,Needed to finalise 2026 reports and balances.
+T-001,Agnes: confirm exiting members' payouts,"Finance, Reporting & Records",Agnes,High,2026-11-30,2026-12-11,Awaiting Feedback,Needed to finalise 2026 reports and balances.
 T-002,Treasurer: provide year-end data (Treasurer Data Request 2026),"Finance, Reporting & Records",Agnes/Treasurer,High,2026-11-30,2026-12-18,Awaiting Feedback,Forwarded via Agnes; feeds Annual & Financial Report.
 T-003,"Finalise Annual, Financial & Welfare Reports 2026 after review","Finance, Reporting & Records",Moses,High,2026-12-01,2026-12-31,In Progress,Update to 31 Dec 2026 fund figures.
 T-004,Report of Work Done (June-December 2026),"Governance, Policy & Legal",Moses,High,2026-12-07,2026-12-09,Draft Shared,Requested by the Chairlady at the last meeting.
@@ -10,10 +10,10 @@ T-008,Meeting with Mercy's photography team on social media,"Website, Branding &
 T-009,KOFISI end-of-year party RSVP (11 Dec),Operations & Administration,Moses,Medium,2026-12-07,2026-12-08,In Progress,Agnes and Hosea Ojwang confirmed; one more place open.
 T-010,KOFISI renewal: sign addendum (to 18 Feb 2027) and settle INV-30260,Operations & Administration,Agnes,High,2026-11-17,2026-12-11,Awaiting Feedback,Confirm payment status and file receipt.
 T-011,KOFISI: submit approved members' list and logo files for screens,Operations & Administration,Moses,Medium,2026-08-28,2026-12-18,Not Started,From the onboarding report.
-T-012,M-PESA Paybill: directors complete outstanding documents,Operations & Administration,Agnes/Directors,High,2026-08-03,2026-12-31,Blocked,"Signed authorisation, director IDs/KRA PINs, BOF1, bank letter."
+T-012,M-PESA Paybill: directors complete outstanding documents,Operations & Administration,Agnes/Directors,High,2026-08-03,2026-12-31,Blocked,"Pending: signed authorisation, director IDs/KRA PINs, BOF1 and bank letter from directors."
 T-013,Investor portal: Agnes real-account test,Investor Portal & Digital Systems,Agnes,High,2026-09-12,2026-12-18,Awaiting Feedback,Required before cutover.
-T-014,"Investor portal: finish dashboards, notifications, statements, payments",Investor Portal & Digital Systems,Moses,High,2026-09-12,2027-01-31,In Progress,See Portal Build sheet.
-T-015,Investor portal go-live / cutover,Investor Portal & Digital Systems,Moses,High,2027-01-04,2027-01-31,Not Started,"Depends on T&Cs, NDA and Agnes test."
+T-014,"Investor portal: post-launch modules (M-PESA payments, notifications)",Investor Portal & Digital Systems,Moses,High,2027-01-04,2027-03-31,Not Started,Core portal complete; M-PESA (Daraja) planned after Paybill approval.
+T-015,Investor portal go-live / cutover,Investor Portal & Digital Systems,Moses,High,2027-01-04,2027-01-31,Not Started,"Portal ready; needs Agnes test, T&Cs and NDA."
 T-016,Draft AWI Membership Agreement,"Governance, Policy & Legal",Moses,High,2026-12-14,2027-01-15,Not Started,Needed for portal sign-up.
 T-017,Draft AWI Terms & Conditions,"Governance, Policy & Legal",Moses,High,2026-12-14,2027-01-15,Not Started,Needed for portal sign-up.
 T-018,Draft AWI Confidentiality Agreement (NDA),"Governance, Policy & Legal",Moses,Medium,2026-12-14,2027-01-15,Not Started,Needed for portal sign-up.
@@ -27,4 +27,4 @@ T-025,"Welcome to AWI 2026 Pack: confirm fees, KCB/Treasurer details","Website, 
 T-026,"Engagement terms: KES 35,000/month retainer approval","Finance, Reporting & Records",Agnes/Members,High,2026-08-19,2026-12-31,Awaiting Feedback,Formalise engagement.
 T-027,Corporate Calendar 2027 & Budget FY2027: approval,"Finance, Reporting & Records",Agnes/Board,Medium,2026-10-23,2026-12-31,Awaiting Feedback,
 T-028,Collect corporate phone from William & keep line active,Operations & Administration,Moses,Low,2026-08-28,2026-12-18,In Progress,
-T-029,AWIVEST Task Planner (this workbook) + GitHub repo,Operations & Administration,Moses,Medium,2026-12-07,2026-12-08,Done & Delivered,github.com/moselanto/Awivest-task-planner-
+T-029,"AWIVEST Task Planner, Report of Work Done and document repository",Operations & Administration,Moses,Medium,2026-12-07,2026-12-08,Done & Delivered,github.com/moselanto/Awivest-task-planner-

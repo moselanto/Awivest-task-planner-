@@ -1,14 +1,15 @@
 id,module,category,status,percent_complete
-PM-01,Member login & registration,Auth & Registration,Completed,1.0
-PM-02,Group login & registration,Auth & Registration,Completed,1.0
-PM-03,Institution login & registration,Auth & Registration,Completed,1.0
-PM-04,Document sign-up / upload,Auth & Registration,Completed,1.0
-PM-05,Investor dashboard,Dashboards,In Progress,0.55
-PM-06,Admin dashboard,Dashboards,In Progress,0.5
-PM-07,Admin document verification & approval,Dashboards,In Progress,0.45
-PM-08,KYC / international member support,Compliance,In Progress,0.6
-PM-09,Notifications & email,Platform,In Progress,0.2
-PM-10,Reporting & statements,Platform,In Progress,0.0
-PM-11,Payments / contributions module,Platform,Not Started,0.0
-PM-12,"Security, roles & permissions",Platform,In Progress,0.4
-PM-13,In-house e-signature (replaces PandaDoc),Compliance,Completed,1.0
+PM-01,Member login & registration (password + emailed code),Auth & Registration,Completed,1.0
+PM-02,Group and institution registration,Auth & Registration,Completed,1.0
+PM-03,Onboarding wizard & KYC uploads,Auth & Registration,Completed,1.0
+PM-04,"Investor dashboard, portfolio & statements (PDF)",Member Portal,Completed,1.0
+PM-05,"Contributions, dividends, goals & planning",Member Portal,Completed,1.0
+PM-06,"Withdrawals (review / decide / pay, atomic payout)",Member Portal,Completed,1.0
+PM-07,"Staff console: approvals, KYC review, member register",Staff Console,Completed,1.0
+PM-08,In-house e-signature & signing chain,Compliance,Completed,1.0
+PM-09,"Reports & CSV/XLSX exports, fund data",Staff Console,Completed,1.0
+PM-10,"Security: RLS, MFA, audit log, rate limits, CSP",Platform,Completed,1.0
+PM-11,Notifications & email (Resend),Platform,Completed,1.0
+PM-12,"Meetings (live video), welfare, forms, opportunities",Member Portal,Completed,1.0
+PM-13,Chairlady acceptance test & go-live (DNS cutover),Go-live,Pending approval,0.8
+PM-14,M-PESA (Daraja) payments,Platform,Planned,0.0
